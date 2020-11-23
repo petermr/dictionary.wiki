@@ -7,6 +7,9 @@ Synonym of `term`. Can be used for searched. Policy on acronyms, abbreviations, 
 ISO 631-1 code for language 
 Optional. defaults to EN
 
+## parent elements
+* entry. Including multiple languages
+
 ## child elements
 None
 
