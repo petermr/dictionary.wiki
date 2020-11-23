@@ -7,10 +7,11 @@
 
 ### Examples
 * `disease`
-*`test_trace`
+* `test_trace`
 #### Not allowed
 * `disease2019`
 * `testTrace`
+* non-pharmaceutical intervention
 
 # dictionary elements
 
