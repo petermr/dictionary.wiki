@@ -9,6 +9,10 @@ Note: `entry` has a `description` attribute with content default to xml:lang=EN.
 
 Optional: ISO 631-1 language
 
+## parent elements
+* entry. Especially for multiple languages
+* synonym. Possibly.
+
 ## child elements
 None
 
