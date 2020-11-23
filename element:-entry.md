@@ -26,6 +26,9 @@ Optional.
 ``` 
 Optional.  
 
+### term
+A noun or noun phrse which is the formal lexical representation of the concept.
+
 ### wikidataID
 The P (property) or Q (item) for the wikidata entry.
 
@@ -43,7 +46,6 @@ The final component of the EN Wikipedia URL entry. Hopefully this will be perman
 Link to the EN Wikidata page. 
 
 Other language variants should be child elements.
-
 
 ## parent elements
 dictionary
