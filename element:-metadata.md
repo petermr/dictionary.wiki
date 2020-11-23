@@ -21,6 +21,13 @@ Date of operation.
 Enum: `sparql`, `blacklist` 
 a flexible controlled vocabulary.
 
-## child elements
-Note: no control over element types. May contain WIKIDATA SPARQL output
+## parent elements
+* dictionary
+* possibly others
 
+## child elements
+Any.
+Note: no control over element types. May contain WIKIDATA SPARQL output, SPARQL queries, or anything else
+
+## text content
+None. (all text is wrapped in elements)
