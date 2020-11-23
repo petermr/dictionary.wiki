@@ -16,3 +16,6 @@ Optional, repeatable (`0,*`)
 Deprecated
 ### plugh
 Mandatory, repeatable (`1,*`)
+
+## text content
+Forbidden
