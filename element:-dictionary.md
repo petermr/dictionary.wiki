@@ -8,6 +8,9 @@
 Mandatory. 
 Must be identical to `dictionary_name`.
 
+## parent elements
+None
+
 ## child elements
 Note: recommended order
 
