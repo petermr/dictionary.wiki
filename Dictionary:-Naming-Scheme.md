@@ -1,4 +1,4 @@
-# Communal naming scheme for dictionaries
+## Communal naming scheme for dictionaries
 
 ### Each dictionary title should contain: 
 * **Name** of the country. eg country.xml
