@@ -13,3 +13,23 @@ PMR this should be in metadata
   </metadata>
 ...
 ````
+
+
+Need a version scheme. very rough
+````
+dictionary/country/
+    country.xml - the latest
+    version20201203/
+These are the working files
+        country.xml - current version of this date
+        update20201130.py
+        update20201130.xml
+            or maybe XML? deletions, adding children, adding entries, etc.
+        update20201125.py or maybe XML?
+        original.xml - original version
+original -apply(update11111) - update22222 ... => final current version
+        work/
+            query.sparql
+            country.sparql.xml
+
+dictionary should contain query and records of edits
