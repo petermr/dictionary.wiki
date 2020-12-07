@@ -6,6 +6,12 @@ Aishwarya
 ## technical lead
 Ayush
 
+## members
+
+Anugrah
+Vanisha
+Vaishali
+
 ## Requirements
 
 ### sectioning
