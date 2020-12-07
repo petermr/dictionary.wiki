@@ -1,5 +1,12 @@
 Software and protocols to update dictionaries
 
 ## Project owner
+Shweata
 
-## Software lead
+## Technical lead
+Ambreen
+
+## members
+Dheeraj
+Rajan
+(Plant Intern)
