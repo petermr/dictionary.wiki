@@ -27,7 +27,7 @@ Start with JATS articles from EPMC. (PMR has a JATS2HTML converter). 250 tags. o
 Hard (may need ML)
 
 
-#### Abstract
+#### Abstract
 #### Introduction
 #### Conclusions
 
@@ -35,4 +35,8 @@ Hard (may need ML)
 
 #### Acknowledgments
 
+### Tasks
+* To identify article category (we're focussing on articles in JATS - XML language currently) of each article.
+-> Find sections(Abstract, Introduction, Materials and Methods, Results, Discussion, etc.) that are there in one particular type of article which is/is not there in other types of articles
+* Create a statistical graph for types of scientific articles (Experiment-based, Review, or Editorial) that people mostly read.
 
