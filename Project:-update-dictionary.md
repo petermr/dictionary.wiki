@@ -1,4 +1,5 @@
 ## Index
+- [Project Description](https://github.com/petermr/dictionary/wiki/Project:-update-dictionary#description)
 - [Requirements](https://github.com/petermr/dictionary/wiki/Project:-update-dictionary#requirments)
 - [Meeting Record](https://github.com/petermr/dictionary/wiki/Project:-update-dictionary#meeting-record)
 - [Task List](https://github.com/petermr/dictionary/wiki/Project:-update-dictionary#task-list)
@@ -23,7 +24,9 @@ Everybody is welcome to set requirements for their dictionary or for any diction
 - @ShweataNHegde: I've set a requirement list for `organization` dictionary, here. https://github.com/petermr/dictionary/issues/3
 
 ## Meeting Record
+### Date
 
 ## Task List
-
+### Date
+- #1
 ## Progress
