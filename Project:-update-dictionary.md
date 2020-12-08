@@ -8,7 +8,7 @@
 ## Description
 Software and protocols to update dictionaries.
 
-## Project Owner
+## Project Manager
 Shweata N. Hegde
 
 ## Technical Lead
