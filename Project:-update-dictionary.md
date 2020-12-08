@@ -1,8 +1,8 @@
 ## Index
-- Requirements
-- Meeting Record
-- Task List
-- Progress
+- [Requirements](https://github.com/petermr/dictionary/wiki/Project:-update-dictionary#requirments)
+- [Meeting Record](https://github.com/petermr/dictionary/wiki/Project:-update-dictionary#meeting-record)
+- [Task List](https://github.com/petermr/dictionary/wiki/Project:-update-dictionary#task-list)
+- [Progress](https://github.com/petermr/dictionary/wiki/Project:-update-dictionary#progress)
 
 ## Description
 Software and protocols to update dictionaries.
