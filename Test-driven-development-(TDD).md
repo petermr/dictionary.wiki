@@ -40,5 +40,13 @@ Element dictionary.getRoot()
 
 Let's start with that...
 
+### duplicates (@ShweataNHegde) (https://github.com/petermr/dictionary/issues/3)
+Large dictionaries like organization and disease have entries which are duplicates. By duplicates, I mean that the entries have the same Wikidata ID but differ in Crossref ID or ICD-10 codes. So, we will need to merge two or more entries with same Wikidata Id into one entry. 
+Steps would be:
+1. Locate the dictionary
+2. Read the entries of the dictionary
+3. Identify two or more entries with same Wikidata Id
+4. Merge them into one entry retaining the differences (like crossrefId and ICD codes). 
+5. Check and Validate after making changes. 
 PLEASE ADD MORE CONSTRAINTS HERE!
 
