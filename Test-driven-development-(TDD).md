@@ -2,8 +2,8 @@
 
 ## Specification 
 * https://docs.python.org/3/library/unittest.html . This is a bit heavy to read, but it's what we need to conform to.
-* https://www.freecodecamp.org/news/learning-to-test-with-python-997ace2d8abe/ 5 min . This shows the iterative approach and some simple tests. It shows how the initial code is designed to fail (often because it's missing or empty) and then code is added.
-NOTE: This garbles the Python so the lines feeds are destroyed.
+* <s>https://www.freecodecamp.org/news/learning-to-test-with-python-997ace2d8abe/ 5 min . This shows the iterative approach and some simple tests. It shows how the initial code is designed to fail (often because it's missing or empty) and then code is added.
+NOTE: This garbles the Python so the lines feeds are destroyed.</s>
 * a bit more detailed narrative https://rubikscode.net/2019/03/04/test-driven-development-tdd-with-python/ . May give some idea about classes and methods
 * https://realpython.com/courses/test-driven-development-pytest/ 5 min is a good introduction to the style and architecture, but the later modules cost money so we'll skip.
 
