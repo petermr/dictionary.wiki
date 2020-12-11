@@ -48,7 +48,9 @@ Steps would be:
 2. Read the entries of the dictionary
 3. Identify two or more entries with same Wikidata Id
 4. Merge them into one entry retaining the differences (like crossrefId and ICD codes). 
-5. Check and Validate after making changes.   
+5. Check and Validate after making changes.     
+A potential solution? https://github.com/petermr/dictionary/discussions/16
+
 
 PLEASE ADD MORE CONSTRAINTS HERE!
 
