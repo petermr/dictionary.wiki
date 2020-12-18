@@ -9,6 +9,8 @@ Luckily, we don't have to download anything extra software to use the language. 
 
 
 ### How we use Schematron
+- Written in xpath
+
 
 ### We need rules that dictionaries comply
 Example: 
