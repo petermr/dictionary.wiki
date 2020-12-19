@@ -43,9 +43,9 @@ As you can already tell, this is fairly intuitive and easy to understand. We hav
 ## How to run it?
 https://github.com/petermr/dictionary/tree/main/pyamidict/pyamidict/resources
 - Assuming that you have cloned the `dictionary` repository and installed `PyCharm`, you can open `pyamidict`(https://github.com/petermr/dictionary/tree/main/pyamidict/) as a project in `PyCharm`. 
-- Once done, navigate to `resources` where you'll find `openvirusschematron.xml`. We have already written some rules (the snippet that you saw in the earlier section), so you don't have to build anything from scratch. 
+- Once done, navigate to `resources` where you'll find `openvirusschematron.xml`(https://github.com/petermr/dictionary/blob/main/pyamidict/pyamidict/resources/openvirusschematron.xml). We have already written some rules (the snippet that you saw in the earlier section), so you don't have to build anything from scratch. 
 - You can add more rules, to the existing ones. More about it, in the [later section](https://github.com/petermr/dictionary/wiki/Schematron:-A-tool-to-validate-dictionaries#suggesting-rules).
-- Now, you'll have to run `schemetron_test.py` by changing the name of the dictionary to the intended dictionary name(highlighted in yellow, in the image). 
+- Now, you'll have to run `schemetron_test.py`(https://github.com/petermr/dictionary/blob/main/pyamidict/pyamidict/resources/schematron_test.py) by changing the name of the dictionary to the intended dictionary name(highlighted in yellow, in the image). 
 ![image](https://user-images.githubusercontent.com/70576776/102680709-be881080-41e0-11eb-886c-1733045c5759.png)
 - The dictionaries that are being validated are from openvirus202011 directory. Make sure that the dictionary that is being specified is the latest one. 
 ## Validating dictionaries
