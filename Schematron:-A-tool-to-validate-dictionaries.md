@@ -1,4 +1,7 @@
-**💡IMPORTANT: Before reading this page, make sure you have Python and an IDE (preferably [PyCharm](https://www.jetbrains.com/pycharm/download/)) installed on your machine.** 
+### **💡IMPORTANT: Before reading this page, make sure you have:**
+1. Python and an IDE (preferably [PyCharm](https://www.jetbrains.com/pycharm/download/)) installed on your machine.
+2. Cloned `dictionary` repository.  
+ `git clone https://github.com/petermr/dictionary`
 ## Schematron - What is it?
 
 [Schematron](https://schematron.com/) is a rule-based programming language for making assertions about the presence or absence of patterns in XML trees. We use Schematron to validate our dictionaries, which are also in the `.xml` format.   
@@ -40,10 +43,10 @@ As you can already tell, this is fairly intuitive and easy to understand. We hav
 ## How to run it?
 https://github.com/petermr/dictionary/tree/main/pyamidict/pyamidict/resources
 - Assuming that you have cloned the `dictionary` repository and installed `PyCharm`, you can open `pyamidict` as a project in `PyCharm`. 
-- Once done, navigate to `resources`, where you'll find `openvirusschematron.xml`. We have already written some rules, so you don't have to build anything from scratch. 
-- This is how the Schematron looks like:
-- You can add more rules, to the existing ones. More about it, here
+- Once done, navigate to `resources`, where you'll find `openvirusschematron.xml`. We have already written some rules (the snippet that you saw earlier), so you don't have to build anything from scratch. 
+- You can add more rules, to the existing ones. More about it, [here](https://github.com/petermr/dictionary/wiki/Schematron:-A-tool-to-validate-dictionaries#additional-rules--how-to-add-them)
 - Now, you'll have to run `schemetron_test.py` by changing the name of the dictionary either from PyCharm or from the command line. 
+![image](https://user-images.githubusercontent.com/70576776/102680709-be881080-41e0-11eb-886c-1733045c5759.png)
 - The dictionaries that are being validated are from openvirus20201109 directory. Make sure that the dictionary that is being specified is the latest one. 
 ## Validate dictionary
 As of now, none of the dictionaries is valid. 
