@@ -1,6 +1,6 @@
 ### **💡IMPORTANT: Before reading this page, make sure you have:**
 1. Python and an IDE (preferably [PyCharm](https://www.jetbrains.com/pycharm/download/)) installed on your machine.
-2. Cloned `dictionary` repository.  
+2. cloned `dictionary` repository.  
  `git clone https://github.com/petermr/dictionary`
 ## Schematron - What is it?
 
@@ -29,13 +29,13 @@ Here is a gist of Schematron code written:
           <assert test="count(@name)&gt;0">Every entry must have name</assert>
           <assert test="count(@term)&gt;0">Every entry must have term</assert>
           <assert test="count(@wikidataID)&gt;0">Every entry must have wikidataID</assert>
-          <!--<assert test="count(synonym)&gt;0">Every entry must have a synonym</assert>-->
-  
+          <assert test="count(@synonym)&gt;0">Every entry must have a synonym</assert>
+
       </rule>
       </pattern>
 </schema>
 ```
-As you can already tell, this is fairly intuitive and easy to understand. We have defined a set of rules that our dictionaries should comply with. What this snippet of Schematron code means is that every dictionary must have a:
+As you can already tell, this is fairly intuitive and easy to understand. We have defined a set of rules that our dictionaries should comply with. The above snippet of the code means that every dictionary must have:
 1. Title
 2. At least one entry
 3. Each entry should have a wikidataURL, description, name, term, wikidataID. 
@@ -43,19 +43,23 @@ As you can already tell, this is fairly intuitive and easy to understand. We hav
 ## How to run it?
 https://github.com/petermr/dictionary/tree/main/pyamidict/pyamidict/resources
 - Assuming that you have cloned the `dictionary` repository and installed `PyCharm`, you can open `pyamidict` as a project in `PyCharm`. 
-- Once done, navigate to `resources`, where you'll find `openvirusschematron.xml`. We have already written some rules (the snippet that you saw earlier), so you don't have to build anything from scratch. 
-- You can add more rules, to the existing ones. More about it, [here](https://github.com/petermr/dictionary/wiki/Schematron:-A-tool-to-validate-dictionaries#additional-rules--how-to-add-them)
-- Now, you'll have to run `schemetron_test.py` by changing the name of the dictionary either from PyCharm or from the command line. 
+- Once done, navigate to `resources` where you'll find `openvirusschematron.xml`. We have already written some rules (the snippet that you saw earlier section), so you don't have to build anything from scratch. 
+- You can add more rules, to the existing ones. More about it, in the [later section](https://github.com/petermr/dictionary/wiki/Schematron:-A-tool-to-validate-dictionaries#suggesting-rules).
+- Now, you'll have to run `schemetron_test.py` by changing the name of the dictionary (highlighted in yellow, in the image). 
 ![image](https://user-images.githubusercontent.com/70576776/102680709-be881080-41e0-11eb-886c-1733045c5759.png)
-- The dictionaries that are being validated are from openvirus20201109 directory. Make sure that the dictionary that is being specified is the latest one. 
-## Validate dictionary
-As of now, none of the dictionaries is valid. 
-## Additional Rules- How to add them?
-If your dictionary fails to validate, that means that it doesn't comply with the set of rules defined in Schematron. In that case, you can suggest addition or deletion of rules- in human-readable form- here. We will add/delete those rules from the existing `.xml` document. Bear in mind, the rules can only be in three forms:
+- The dictionaries that are being validated are from openvirus202011 directory. Make sure that the dictionary that is being specified is the latest one. 
+## Validating dictionaries
+As of now, none of the dictionaries is valid. That's because there are some inconsistencies in how we have chosen to create these dictionaries. Therefore, we need
+1. Consistent naming
+2. Addition/Deletion of rules
+## Suggesting Rules
+If your dictionary fails to validate, that means that it doesn't comply with the set of rules we've defined in Schematron. In that case, you can suggest addition or deletion of rules- in human-readable form- here. We will add/delete those rules from the existing `openvirusschematron.xml` document. Bear in mind, the rules can only come in three forms:
 1. Must be
 2. Maybe
 3. Must not be
-
+```
+Make your suggestions here
+```
 
 
 
