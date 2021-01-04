@@ -17,7 +17,7 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
 
 ### Date: 4th Jan. 2021
 ### Participants: PMR, GY, Ayush, Mukul, Dheeraj, Shweata, Radhu
-- Welcome to the new NIPGR Intern, Radhu!
+- Welcome Radhu, the new NIPGR intern!
 - History and a bit of Context:
   - 1.5 years ago, NIPGR-ContentMine internships started. 
   - Plant literature into a database. 
