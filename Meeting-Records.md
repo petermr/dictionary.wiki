@@ -39,3 +39,9 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
   - Meeting Account 
 - Brief recap of the openVirus work so far. (By Shweata, Ayush, PMR and Dheeraj) 
 - Requirments for `pygetpapers` is documented here https://github.com/petermr/openVirus/wiki/pygetpapers
+- `pyamidict` We discussed the general workings of the code PMR developed. https://github.com/petermr/dictionary/blob/main/pythoncode/pyamidict/editor/amidict.py  
+IMMEDIATE TASKS
+- Coordinate the review for `pygetpapers` -> Ayush
+- Revise dictionaries
+- prototype code to search using Dictionary
+- Proper labelling and naming of rules for dictionary validation
