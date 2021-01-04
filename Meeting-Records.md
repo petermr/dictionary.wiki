@@ -17,13 +17,14 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
 
 ### Date: 4th Jan. 2021
 ### Participants: PMR, GY, Ayush, Mukul, Dheeraj, Shweata, Radhu
+### Key Points
 - Welcome Radhu, the new NIPGR intern!
 - History and a bit of Context:
   - 1.5 years ago, NIPGR-ContentMine internships started. 
   - Plant literature into a database. 
   - openVirus started in March with a focus on 'viral epidemics. 
   - Gita ma'am's group has developed EssOilDB which is now being converted to use for the newer technology. New interns will be working on this. 
-  - We will continue to work on viruses. 
+  - We will continue to work on openVirus dictionaries as well. 
   - We follow 'open notebook philosophy'
 - Review the EssOilDB and Emanuel work to make sure it's compatible. 
 - Review:
@@ -37,10 +38,10 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
   - Agenda 
   - Run the Meetings
   - Meeting Account 
-- Brief recap of the openVirus work so far. (By Shweata, Ayush, PMR and Dheeraj) 
+- Brief recap of the 'openVirus work' so far. (By Shweata, Ayush, PMR and Dheeraj) 
 - Requirments for `pygetpapers` is documented here https://github.com/petermr/openVirus/wiki/pygetpapers
 - `pyamidict` We discussed the general workings of the code PMR developed. https://github.com/petermr/dictionary/blob/main/pythoncode/pyamidict/editor/amidict.py  
-IMMEDIATE TASKS
+#### IMMEDIATE TASKS
 - Coordinate the review for `pygetpapers` -> Ayush
 - Revise dictionaries
 - prototype code to search using Dictionary
