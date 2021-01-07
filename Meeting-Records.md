@@ -58,7 +58,7 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
 - Brief about tigr2ess Program to Radhu (https://github.com/petermr/tigr2ess)
 - Explanation of `pygetpapers` by Ayush
 - Test-Driven Development: Collectively drafted some tests to implement for `pyamidict`
-- **Branching**: As multiple people are going to be involved in the development of software, it's important to make sure that we don't change each others' codes without knowing. Branching, therefore, becomes important. Radhu and Ayush, together are going to write a guide for all of us to help us understand how branching works. 
+- **Branching**: As multiple people are going to be involved in the development of software, it's important to make sure that we don't change each others' codes without knowing. Branching, therefore, becomes important. Radhu and Ayush, together are going to write a guide for all of us to help understand how branching works. 
 
 
 
