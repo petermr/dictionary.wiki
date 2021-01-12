@@ -60,6 +60,27 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
 - Test-Driven Development: Collectively drafted some tests to implement for `pyamidict`
 - **Branching**: As multiple people are going to be involved in the development of software, it's important to make sure that we don't change each others' codes without knowing. Branching, therefore, becomes important. Radhu and Ayush, together are going to write a guide for all of us to help understand how branching works. 
 
+### Date: 7th Jan. 2021
+### Participants: PMR, GY, Ayush, Dheeraj, Radhu, Kanishka, Manisha
+### Key Points
+
+* Welcome Kanishka, Manisha the new NIPGR intern!
+* Getting to know each other's computational backgrounds.
+* Introduction given to each intern and brief overview of their role in project.
+* We got an overview of the people, the project, the resources, how they are used,  and how to build them.
+* Discussion about the agenda behind openVirus (wikicite presentation) By PMR, to build a system so that anybody can understand the science behind the current pandemic.
+* Gita ma'am's group has developed EssOilDB which is now being converted to use for the newer technology. New interns will be working on this.
+* Aim to start "4-projects" - for new interns with different criteria including Parts of plant, Chemicals, Extraction method & Analytic method.
+* Introduction about working of "Slack" and interns to new interns.
+* Introduction about working of Github.
+* PMR introduced 3 Software Projec (getpapers, pygetpapers, Ami Dictionary).
+* learn how to use the wiki and contribute.   
+* Discussion on running getpapers to retrive papers from medrxiv.
+* Running maven to build ami.
+#### TASKS
+
+* be able to run getpapers and ami with existing dictionaries.
+* explore dictionaries in https://github.com/petermr/dictionary/tree/main/openVirus202011
 
 
 
