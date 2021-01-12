@@ -60,7 +60,7 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
 - Test-Driven Development: Collectively drafted some tests to implement for `pyamidict`
 - **Branching**: As multiple people are going to be involved in the development of software, it's important to make sure that we don't change each others' codes without knowing. Branching, therefore, becomes important. Radhu and Ayush, together are going to write a guide for all of us to help understand how branching works. 
 
-### Date: 7th Jan. 2021
+### Date: 11th Jan. 2021
 ### Participants: PMR, GY, Ayush, Dheeraj, Radhu, Kanishka, Manisha
 ### Key Points
 
