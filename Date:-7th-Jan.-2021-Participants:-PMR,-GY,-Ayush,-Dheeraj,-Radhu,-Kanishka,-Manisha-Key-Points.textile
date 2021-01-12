@@ -1,0 +1,13 @@
+
+* Welcome Kanishka, Manisha the new NIPGR intern!
+* Introduction given to each intern and brief overview of their role in project.
+* We got an overview of the people, the project, the resources, how they are used,  and how to build them.
+* Discussion about the agenda behind openVirus (wikicite presentation) By PMR, to build a system so that anybody can understand the science behind the current pandemic.
+* Gita ma'am's group has developed EssOilDB which is now being converted to use for the newer technology. New interns will be working on this.
+* Aim to start "4-projects" - for new interns with different criteria including Parts of plant, Chemicals, Extraction method & Analytic method.
+* Introduction about working of "Slack" and interns to new interns.
+* Introduction about working of Github.
+* PMR introduced 3 Software Projec (getpapers, pygetpapers, Ami Dictionary).
+* learn how to use the wiki and contribute.   
+* Discussion on running getpapers to retrive papers from medrxiv.
+* Running maven to build ami.
