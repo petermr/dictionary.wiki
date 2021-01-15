@@ -102,6 +102,7 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
     - Organization
     - Disease
     - Drug(?)
+- Interns' standup
 - `pygetpapers` Reviewing Ayush's code 
   - https://colab.research.google.com/drive/1PwJ7ZjqVC9DCC1pKfZxu5EdAhSDWZAwe?usp=sharing#scrollTo=_1CrrneEsSuW
   - https://colab.research.google.com/drive/1UuiCX19ozC_UAvxxlYP947_CGi0akOyh?usp=sharing#scrollTo=NNdnIP6jhBno
