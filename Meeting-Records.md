@@ -82,6 +82,38 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
 * be able to run getpapers and ami with existing dictionaries.
 * explore dictionaries in https://github.com/petermr/dictionary/tree/main/openVirus202011
 
+### Date: 14th Jan. 2021
+### Participants: PMR, GY, Ayush, Dheeraj, Kanishka, Prashant, Radhu, Shweata
+### Key Points
+- Welcoming our new intern, Prashant
+- A brief introduction of new interns
+- A short review of the CEV Open project
+- Brainstorming and discussing potential project ideas, feasible in 6 months time
+- Project Ideas generated at the end of the session:
+  - **Phytochemistry-specific Projects** (tentative):
+    - Medicinal activities of plant essential oils
+    - Volatile Terpenes and genes
+    - Essential oils from invasive species
+  - **Tech/Independent Projects**:
+    - `pygetpapers`
+    - `pyamidict`
+    - `search`
+    - Location (Country)
+    - Organization
+    - Disease
+    - Drug(?)
+- `pygetpapers` Reviewing Ayush's code 
+  - https://colab.research.google.com/drive/1PwJ7ZjqVC9DCC1pKfZxu5EdAhSDWZAwe?usp=sharing#scrollTo=_1CrrneEsSuW
+  - https://colab.research.google.com/drive/1UuiCX19ozC_UAvxxlYP947_CGi0akOyh?usp=sharing#scrollTo=NNdnIP6jhBno
+#### Immediate tasks
+- Shweata: Email all the volunteers of openVirus team informing the new developments and project ideas. 
+  - Ambreen, Anugrah, Rajan, Vanisha, Vaishali, Aishwarya, Mukul
+  - Priya, Kareena, Sana
+- Scoping Review: Preliminary searching and readings. Mainly to figure out the feasibility. 
+  - Radhu: Medicinal activities of plant essential oils
+  - Kanishka: Volatile Terpenes and genes
+  - Prashant: Essential oils from invasive species
+
 
 
 
