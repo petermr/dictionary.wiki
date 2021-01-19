@@ -120,6 +120,24 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
 ### Key Points
 - Brief introduction by each intern and getting started.
 - Briefly discussed the progress about Ambreen's wrok.
+- A short review of the CEV Open project.
+- Discussion about last 3-4 week's works so far.
+- 4 core dictionaries:
+   - country (Ambreen) => location => geolocation services
+   - disease (Dheeraj) - human disease
+   - drugs (Rajan)
+   - organizations (Shweata, Vaishali)
+- `pygetpapers` Reviewing Ayush's code. 
+- Explanation of pygetpapers by Ayush to Ambreen and Vaishali.
+- Review of PMC papers to explain the interns about sectioning and output of xml files.
+- Review of dictionaries(Plants and openvirus).
+- Review of shweata's and dheeraj's excellent developments on "instanceof" and OPTIONAL work.
+- Discussion on SPARQL queries and downloading the .xml file.
+- Extended discussion on dictionaries, editing the wikipage dict schema, different terms and elements of wikidata.
+
+
+
+
 
 
 
