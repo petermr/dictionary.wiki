@@ -134,9 +134,14 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
 - Review of shweata's and dheeraj's excellent developments on "instanceof" and OPTIONAL work.
 - Discussion on SPARQL queries and downloading the .xml file.
 - Extended discussion on dictionaries, editing the wikipage dict schema, different terms and elements of wikidata.
-- Review on Poster of  "WikiFactMine for Pythochemistry".
+- Review on Poster of  "WikiFactMine for Phytochemistry".
 
+Thanks @Radhu. good start.
+There are some typos (wrok, Pythochemistry)
+Some things are case sensitive or space sensitive ("instance of", "CEVOpen"). This matters because machines can't correct errors.
+Can you remind us of the core projects? Did we decide on the fourth project for the new intern? I think we had "pheromones" . We'll need to agree this with Gita. 
 
+We need a little more detail (perhaps an extra line or two) where decisions were made. Where we have "extended discussion" we certainly need more. We have to assume that some people won't have been able to join and the record is important. 
 
 
 
