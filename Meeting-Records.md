@@ -134,6 +134,9 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
 - Review of shweata's and dheeraj's excellent developments on "instanceof" and OPTIONAL work.
 - Discussion on SPARQL queries and downloading the .xml file.
 - Extended discussion on dictionaries, editing the wikipage dict schema, different terms and elements of wikidata.
+- Review on Poster of  "WikiFactMine for Pythochemistry".
+
+
 
 
 
