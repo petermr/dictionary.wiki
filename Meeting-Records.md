@@ -115,6 +115,12 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
   - Kanishka: Volatile Terpenes and genes
   - Prashant: Essential oils from invasive species
 
+### Date: 18th Jan. 2021
+### Participants: PMR, GY, Ayush, Ambreen, Vaishali, Radhu, Shweata
+### Key Points
+- Brief introduction by each intern and getting started.
+- Briefly discussed the progress about Ambreen's wrok.
+
 
 
 
