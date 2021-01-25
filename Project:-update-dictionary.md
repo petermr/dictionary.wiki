@@ -13,12 +13,12 @@ Software and protocols to update dictionaries.
 Shweata N. Hegde
 
 ## Technical Lead
-Ambreen Hamadani
+PMR, Ambreen Hamadani
 
 ## Members
 - Dheeraj Kumar
 - Pruthivrajan
-- Plant Intern, who is yet to join. 
+- Plant Interns 
 
 ## Requirments 
 Everybody is welcome to set requirements for their dictionary or for any dictionaries, in general. 
@@ -37,8 +37,14 @@ Everybody is welcome to set requirements for their dictionary or for any diction
 
 ### Date: 25th Jan. 2021
 #### Requirements - CEVOpen
-- Incomplete dictionaries(?)- Activity, extraction method [Ask Emanuel]
-- Revised description and extract synonym. 
+- Incomplete dictionaries(?)- Activity, extraction method, plant parts [Ask Emanuel]
+- Revise description and extract synonym. 
 - Some terms have wikidata id of scholarly articles
-- Does Wikidata id of terms still exist? (Some items were either moved or deleted since the dictionary was created)
+- Does Wikidata id of terms still exist? (Some items might have either be moved or deleted since the dictionary was created) Write python code to go through the ids and check if they exist
+- PMR: plant genera - Write software to convert SPARQL output into the dictionary. 
+- volatile_compound
+   - PROBLEM: Chemicals have commons in them. AltLabel gives synonyms separated by a comma. 
+   - PMR: Query all the chemicals automatically and look them up. 
+   - Find out if the compounds are in CheBI
+   - **found in taxon property - P703**
 ## Progress
