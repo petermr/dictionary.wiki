@@ -143,6 +143,22 @@ Can you remind us of the core projects? Did we decide on the fourth project for 
 
 We need a little more detail (perhaps an extra line or two) where decisions were made. Where we have "extended discussion" we certainly need more. We have to assume that some people won't have been able to join and the record is important. 
 
+### Date: 21th Jan. 2021
+### Participants: PMR, GY, Ayush, Kanishka, Dheeraj, Shweata, Radhu, Prashant
+### Key Points
+- Briefly discussed the progress and the future directions for the project.
+- Discussed on the new and exciting directions to the project.
+- Standup by interns (those who are present)
+- Extended discussion on dictionaries, editing the wikipage dict schema, different terms and elements of wikidata
+- Some requirements we identified
+    - merge entries with same WikidataID
+    - detect and eliminate scholarly articles, books, etc.
+    - add language wikipedia pages from wikidataID
+    - (SH) post-SPARQL filtering, or query refinement
+    - translate attributes into wikidata properties where possible (crossrefid => _p3153_crossrefid)
+    - remove unwanted terms (term value or wikidataID)
+
+
 
 
 
