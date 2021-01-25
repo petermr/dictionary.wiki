@@ -25,9 +25,20 @@ Everybody is welcome to set requirements for their dictionary or for any diction
 - @ShweataNHegde: I've set a requirement list for `organization` dictionary, here. https://github.com/petermr/dictionary/issues/3
 
 ## Meeting Record
-### Date
+### Date: 21st Jan. 2021
+#### Requirements:
+* merge entries with same WikidataID
+* detect and eliminate scholarly articles, books, etc.
+* add language wikipedia pages from wikidataID
+* (SH) post-SPARQL filtering, or query refinement
+* translate attributes into wikidata properties where possible (crossrefid => _p3153_crossrefid)
+* remove unwanted terms (term value or wikidataID)
 
-## Task List
-### Date
-- #1
+
+### Date: 25th Jan. 2021
+#### Requirements - CEVOpen
+- Incomplete dictionaries(?)- Activity, extraction method [Ask Emanuel]
+- Revised description and extract synonym. 
+- Some terms have wikidata id of scholarly articles
+- Does Wikidata id of terms still exist? (Some items were either moved or deleted since the dictionary was created)
 ## Progress
