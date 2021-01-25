@@ -37,13 +37,13 @@ Everybody is welcome to set requirements for their dictionary or for any diction
 
 ### Date: 25th Jan. 2021
 #### Requirements - CEVOpen
-- Incomplete dictionaries(?)- Activity, extraction method, plant parts [Ask Emanuel]
+- Incomplete dictionaries(?)- Activity, extraction method, plant parts [Ask Emanuel] - Missing Wikidata items
 - Revise description and extract synonym. 
 - Some terms have wikidata id of scholarly articles
 - Does Wikidata id of terms still exist? (Some items might have either be moved or deleted since the dictionary was created) Write python code to go through the ids and check if they exist
-- PMR: plant genera - Write software to convert SPARQL output into the dictionary. 
+- PMR: Write software to convert SPARQL output into the dictionary. 
 - volatile_compound
-   - PROBLEM: Chemicals have commons in them. AltLabel gives synonyms separated by a comma. 
+   - PROBLEM: Chemicals have commas in them. AltLabel gives synonyms separated by a comma. 
    - PMR: Query all the chemicals automatically and look them up. 
    - Find out if the compounds are in CheBI
    - **found in taxon property - P703**
