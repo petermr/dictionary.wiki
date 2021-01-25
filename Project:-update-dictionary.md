@@ -47,4 +47,5 @@ Everybody is welcome to set requirements for their dictionary or for any diction
    - PMR: Query all the chemicals automatically and look them up. 
    - Find out if the compounds are in CheBI
    - **found in taxon property - P703**
+- Genes dictionary - Contact Guilia 
 ## Progress
