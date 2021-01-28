@@ -158,6 +158,28 @@ We need a little more detail (perhaps an extra line or two) where decisions were
     - translate attributes into wikidata properties where possible (crossrefid => _p3153_crossrefid)
     - remove unwanted terms (term value or wikidataID)
 
+### Date: 25th Jan. 2021
+### Participants: PMR, GY, Ayush, Dheeraj, Anugrah, Shweata, Radhu, Ambreen  
+### Key Points
+
+- Introduction about planner for new interns
+- Dictionaries 
+    - Plant(Radhu)
+    - Compound(Kanishka)
+    - Gene(Prashant)
+- Incomplete dictionaries(?)- Activity, extraction method, plant parts [Ask Emanuel] - Missing Wikidata items
+- Revise description and extract synonym.
+- Some terms have wikidata id of scholarly articles
+- Does Wikidata id of terms still exist? (Some items might have either be moved or deleted since the dictionary was created) 
+- Write python code to go through the ids and check if they exist
+- PMR: Write software to convert SPARQL output into the dictionary.
+- volatile_compound
+   - PROBLEM: Chemicals have commas in them. AltLabel gives synonyms separated by a comma.
+   - PMR: Query all the chemicals automatically and look them up.
+   - Find out if the compounds are in CheBI
+   - found in taxon property - P703
+- Genes dictionary - Contact Guilia
+
 
 
 
