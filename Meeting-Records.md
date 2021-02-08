@@ -73,7 +73,7 @@ https://github.com/petermr/openVirus/wiki/Records-and-Reports
 * Aim to start "4-projects" - for new interns with different criteria including Parts of plant, Chemicals, Extraction method & Analytic method.
 * Introduction about working of "Slack" and interns to new interns.
 * Introduction about working of Github.
-* PMR introduced 3 Software Projec (getpapers, pygetpapers, Ami Dictionary).
+* PMR introduced 3 Software Project (getpapers, pygetpapers, Ami Dictionary).
 * learn how to use the wiki and contribute.   
 * Discussion on running getpapers to retrive papers from medrxiv.
 * Running maven to build ami.
@@ -184,10 +184,22 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 ### Key Points
 - PMR's Network has dropped and he has a meeting so no meeting on Thursday. 
 ### Date: 1st Feb. 2021
-### Participants: PMR, GY, Ayush, Dheeraj, Anugrah, Shweata, Radhu, Ambreen  
+### Participants: PMR, GY, Shweata, Radhu, Ambreen, Talha, Vasant  
 ### Key Points
+- Welcome Vasant, Talha the new NIPGR interns!
+- Getting to know each others Backgrounds.
+- General instruction given to all by Gitanjali Ma'am.
+- We got an overview of the people, the project, the resources, how they are used, and how to build them. 
+- Discussion about the agenda behind openVirus By PMR, to build a system so that anybody can understand the science behind the current pandemic.
+- Introduction about working of "Slack" and interns to new interns.
+- Introduction about working of Github.
+- Mini Projects:
+   - Medicinal oils (Emanuel (Manny) Faria) (Radhu Ladani)
+   - Genes (Giulia Arsuffi) (Talha Hasan)
+   - Invasive species ( Gitanjali Yadav) (Kanishka Parashar)
+   - PMR introduced 3 Software Project (getpapers, pygetpapers, Ami Dictionary).
 ### Date: 4th Feb. 2021
-### Participants: PMR, GY, Ayush, Dheeraj, Anugrah, Shweata, Radhu, Ambreen  
+### Participants: PMR, GY, Dheeraj, Talha, Vasant, Shweata, Radhu, Kanishka 
 ### Key Points
 
 
