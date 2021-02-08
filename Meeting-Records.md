@@ -179,6 +179,16 @@ We need a little more detail (perhaps an extra line or two) where decisions were
    - Find out if the compounds are in CheBI
    - found in taxon property - P703
 - Genes dictionary - Contact Guilia
+### Date: 28th Jan. 2021
+### Participants: PMR, Shweata, Radhu, Prashant   
+### Key Points
+- PMR's Network has dropped and he has a meeting so no meeting on Thursday. 
+### Date: 1st Feb. 2021
+### Participants: PMR, GY, Ayush, Dheeraj, Anugrah, Shweata, Radhu, Ambreen  
+### Key Points
+### Date: 4th Feb. 2021
+### Participants: PMR, GY, Ayush, Dheeraj, Anugrah, Shweata, Radhu, Ambreen  
+### Key Points
 
 
 
