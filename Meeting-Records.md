@@ -193,14 +193,25 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 - Discussion about the agenda behind openVirus By PMR, to build a system so that anybody can understand the science behind the current pandemic.
 - Introduction about working of "Slack" and interns to new interns.
 - Introduction about working of Github.
-- Mini Projects:
+- Mini Projects: Each project should have a scientific target. It must involve technology development.
    - Medicinal oils (Emanuel (Manny) Faria) (Radhu Ladani)
    - Genes (Giulia Arsuffi) (Talha Hasan)
    - Invasive species ( Gitanjali Yadav) (Kanishka Parashar)
-   - PMR introduced 3 Software Project (getpapers, pygetpapers, Ami Dictionary).
+- PMR introduced 3 Software Project (getpapers, pygetpapers, Ami Dictionary).
 ### Date: 4th Feb. 2021
 ### Participants: PMR, GY, Dheeraj, Talha, Vasant, Shweata, Radhu, Kanishka 
 ### Key Points
+- Explanation of a dictionary given by PMR , "Ocimum sanctum". Introducton to 'xml' markup language and other components such as 'elements', 'attributes' and Q number for wikidata.
+- Scientific strategy discussion over "Why we are doing these Projects?" To build an organized system using technological tools
+- Review of each intern's dictionary. Each one to create their dictionary's own wiki page.
+- Review of each miniproject (update your project pages with progress made, Create pages for tools which you use) 
+- Everyone to commit their miniproject data on Github ( https://github.com/petermr/CEVOpen/wiki)
+- Main components of intern activity:
+   - Technology - (getpapers, ami, wikidata/SPARQL) - search
+   - Dictionaries (1 existing dictionary, 1 new dictionary) approx
+   - Miniproject chemotype, genotype, activities (medicinal) phenotype - invasive species
+   - Integration - how these fit together - an atlas
+
 
 
 
