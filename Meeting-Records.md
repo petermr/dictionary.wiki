@@ -201,6 +201,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 ### Date: 4th Feb. 2021
 ### Participants: PMR, GY, Dheeraj, Talha, Vasant, Shweata, Radhu, Kanishka 
 ### Key Points
+- Briefly discussed the progress and the future directions for the project.
 - Explanation of a dictionary given by PMR , "Ocimum sanctum". Introducton to 'xml' markup language and other components such as 'elements', 'attributes' and Q number for wikidata.
 - Scientific strategy discussion over "Why we are doing these Projects?" To build an organized system using technological tools
 - Review of each intern's dictionary. Each one to create their dictionary's own wiki page.
@@ -211,6 +212,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
    - Dictionaries (1 existing dictionary, 1 new dictionary) approx
    - Miniproject chemotype, genotype, activities (medicinal) phenotype - invasive species
    - Integration - how these fit together - an atlas
+- All new topics of project will be discussed in slack and create Wiki pages on CEVOpen as Slack is for immediate coneversations and Github is for strucuted technical conversions.
 
 
 
