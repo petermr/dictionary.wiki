@@ -217,6 +217,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 ### Date: 8th Feb. 2021
 ### Participants: PMR, GY, Dheeraj, Talha, Vasant, Shweata, Radhu, Kanishka, Ambreen 
 ### Key Points
+- 
 
 ### Date: 11th Feb. 2021
 ### Participants: PMR, Dheeraj, Talha, Vasant, Shweata, Radhu, Kanishka, 
@@ -226,7 +227,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 - Discussion of organization documents of Github and blockage of interns.
 - Explanation of Shuttleworth Foundation by PMR including their fellows, fellowships as well present the ideas of people who are open, innovative, global, etc.  
     - Open: “A piece of data or content is open if anyone is free to use, reuse, and redistribute it - subject only, at most, to the requirement to attribute and/or share-alike.”
-- Discussed the outline of "flashforward" Presentation
+- Discussed the outline of "FlashForward presentation"
    - ISC report and overview (PMR)
    - Shweata overview
    - Tigr2ess -> open climate -> open virus -> CEVopenPlant (-> crops, -> plant technology)
@@ -236,6 +237,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
    - (background photos - farms, landscapes, etc.) - stress mobile?
 - Theme finalization about event: "Scientific knowledge for Global Challenges"
 - Review of `pygetpapers` and explanation of Flowchart by Ayush and PMR.
+- difference between `pygetpapers' and `getpapers' https://github.com/petermr/dictionary/blob/main/pygetpapersdev/oldgetpapers.js
 
 
 
