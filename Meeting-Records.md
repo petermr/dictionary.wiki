@@ -217,8 +217,13 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 ### Date: 8th Feb. 2021
 ### Participants: PMR, GY, Dheeraj, Talha, Vasant, Shweata, Radhu, Kanishka, Ambreen 
 ### Key Points
-- 
-
+- Brief project review by PMR to GY regarding the progress made and upcoming tasks.
+- Standup by each interns.
+- Introduction to interns about `getpapers` and `ami` search query by PMR.
+- Review of Vasant and Talha's miniprojects.
+- Review of dictionary- if each contains name, term, wikidata ID, wikidata label, description, Wikipedia URL.
+- Update the dictionary-Do all entries have synonyms? Wikipedia pages? If not we have to add them and how to retrieve these using VALUES.
+ 
 ### Date: 11th Feb. 2021
 ### Participants: PMR, Dheeraj, Talha, Vasant, Shweata, Radhu, Kanishka, 
 ### Key Points
@@ -237,7 +242,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
    - (background photos - farms, landscapes, etc.) - stress mobile?
 - Theme finalization about event: "Scientific knowledge for Global Challenges"
 - Review of `pygetpapers` and explanation of Flowchart by Ayush and PMR.
-- difference between `pygetpapers' and `getpapers' https://github.com/petermr/dictionary/blob/main/pygetpapersdev/oldgetpapers.js
+- difference between `pygetpapers` and `getpapers` https://github.com/petermr/dictionary/blob/main/pygetpapersdev/oldgetpapers.js
 
 
 
