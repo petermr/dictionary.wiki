@@ -202,17 +202,42 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 ### Participants: PMR, GY, Dheeraj, Talha, Vasant, Shweata, Radhu, Kanishka 
 ### Key Points
 - Briefly discussed the progress and the future directions for the project.
-- Explanation of a dictionary given by PMR , "Ocimum sanctum". Introducton to 'xml' markup language and other components such as 'elements', 'attributes' and Q number for wikidata.
+- Explanation of a dictionary given by PMR , "Ocimum sanctum". Introduction to 'xml' markup language and other components such as 'elements', 'attributes' and Q number for wikidata.
 - Scientific strategy discussion over "Why we are doing these Projects?" To build an organized system using technological tools
 - Review of each intern's dictionary. Each one to create their dictionary's own wiki page.
 - Review of each miniproject (update your project pages with progress made, Create pages for tools which you use) 
 - Everyone to commit their miniproject data on Github ( https://github.com/petermr/CEVOpen/wiki)
 - Main components of intern activity:
    - Technology - (getpapers, ami, wikidata/SPARQL) - search
-   - Dictionaries (1 existing dictionary, 1 new dictionary) approx
+   - Dictionaries (1 existing dictionary, 1 new dictionary) approx.
    - Miniproject chemotype, genotype, activities (medicinal) phenotype - invasive species
    - Integration - how these fit together - an atlas
-- All new topics of project will be discussed in slack and create Wiki pages on CEVOpen as Slack is for immediate coneversations and Github is for strucuted technical conversions.
+- All new topics of project will be discussed in slack and create Wiki pages on CEVOpen as Slack is for immediate conversations and GitHub is for structured technical conversions.
+
+### Date: 8th Feb. 2021
+### Participants: PMR, GY, Dheeraj, Talha, Vasant, Shweata, Radhu, Kanishka, Ambreen 
+### Key Points
+
+### Date: 11th Feb. 2021
+### Participants: PMR, Dheeraj, Talha, Vasant, Shweata, Radhu, Kanishka, 
+### Key Points
+- Briefly discussed the progress and the future directions for the project.
+- Interns' standup
+- Discussion of organization documents of Github and blockage of interns.
+- Explanation of Shuttleworth Foundation by PMR including their fellows, fellowships as well present the ideas of people who are open, innovative, global, etc.  
+    - Open: “A piece of data or content is open if anyone is free to use, reuse, and redistribute it - subject only, at most, to the requirement to attribute and/or share-alike.”
+- Discussed the outline of "flashforward" Presentation
+   - ISC report and overview (PMR)
+   - Shweata overview
+   - Tigr2ess -> open climate -> open virus -> CEVopenPlant (-> crops, -> plant technology)
+   - Ayush pygetpapers (launch)
+   - demo of Wikidata/SPARQL - Dheeraj? + interns?
+   - (miniprojects) -> matplotlib displays
+   - (background photos - farms, landscapes, etc.) - stress mobile?
+- Theme finalization about event: "Scientific knowledge for Global Challenges"
+- Review of `pygetpapers` and explanation of Flowchart by Ayush and PMR.
+
+
 
 
 
