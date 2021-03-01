@@ -281,7 +281,13 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 - Discuss the time slot for the presentation 
 - interns gave demo for their particular topic 
 - PMR and other members suggest points and correction so presentation would me more precise.
-- get familiars with the BigBlueButton  
+- get familiars with the BigBlueButton
+  
+### Date: 25th Feb. 2021
+### Participants: PMR, GY, Ayush, Talha, Vasant, Ambreen, Shweata, Radhu, Kanishka 
+### Key Points
+- Day of Flash Forward Workshop 
+
  
 
 
