@@ -86,5 +86,6 @@ optional arguments:
 - A folder called `papers` was created within "ops_test" where both the `.XML` and `.pdf` of 20 papers were downloaded. The corresponding pickle files were also created for each paper. 
 - Apart from that,
   - a `.csv` file with PMC id, HTML link, pdf link, title, and the author info was created in `papers`
-  - a pickle file with the information on all papers. 
- 
+  - a pickle file with the information on all papers. (useful if the network breaks off. Download can resume from where it left off)
+ #### Comments
+- It might be useful to add a timer to know how much time it takes download each paper. 
