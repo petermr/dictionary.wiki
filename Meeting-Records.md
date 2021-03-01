@@ -263,8 +263,8 @@ We need a little more detail (perhaps an extra line or two) where decisions were
    - we will demo the technology
    - discuss what the world would like to be able to do. This includes non-English languages.
 - PMR will introduce current project EO, past projects climate and epidemics ? demo is specific topic of invasive species ? theme invasive species ? introductions ?
-[St Edmunds Game - Gita. Present science to non-scientists. Fun! Involved. May 2021]
-- Presentation discussion of openVirus:
+     [St Edmunds Game - Gita. Present science to non-scientists. Fun! Involved. May 2021]
+- Presentation discussion of openVirus Overview of the project:
    - Shweata (Textmining software and community - Introduction) - 5 min.
    - Ambreen (Her experience, initial results and machine learning 101 - 5 min.
 - What interns can present (CEVOpen - Invasive species theme):
@@ -275,13 +275,16 @@ We need a little more detail (perhaps an extra line or two) where decisions were
    - Ayush - pygetpapers demonstration - 5 min.
 
 
-### Date: 22nd Feb. 2021
-### Participants: PMR, GY, Ayush, Talha, Vasant, Ambreen, Radhu, Kanishka 
+### Date: 22nd, 23th, 24th Feb. 2021
+### Participants: PMR, GY, Ayush, Talha, Vasant, Ambreen, Shweata, Radhu, Kanishka 
 ### Key Points
+- Discuss the time slot for the presentation 
+- interns gave demo for their particular topic 
+- PMR and other members suggest points and correction so presentation would me more precise.
+- get familiars with the BigBlueButton  
+ 
 
-### Date: 25th Feb. 2021
-### Participants: PMR, Ayush, Talha, Vasant, Ambreen, Shweata, Radhu
-### Key Points
+
 
 
 
