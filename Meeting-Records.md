@@ -225,7 +225,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 - Update the dictionary-Do all entries have synonyms? Wikipedia pages? If not we have to add them and how to retrieve these using VALUES.
  
 ### Date: 11th Feb. 2021
-### Participants: PMR, Dheeraj, Talha, Vasant, Shweata, Radhu, Kanishka, 
+### Participants: PMR, Dheeraj, Talha, Vasant, Shweata, Radhu, Kanishka 
 ### Key Points
 - Briefly discussed the progress and the future directions for the project.
 - Interns' standup
@@ -243,6 +243,45 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 - Theme finalization about event: "Scientific knowledge for Global Challenges"
 - Review of `pygetpapers` and explanation of Flowchart by Ayush and PMR.
 - difference between `pygetpapers` and `getpapers` https://github.com/petermr/dictionary/blob/main/pygetpapersdev/oldgetpapers.js
+
+### Date: 15th Feb. 2021
+### Participants: PMR, GY, Ayush, Talha, Vasant, Ambreen, Shweata, Radhu, Kanishka 
+### Key Points
+- Standup by interns (those who are present)
+- Planning for the event (Flash Forward Workshop). It is going to be a hands-on session for people to try out our software and give us feedback. We are also going to discuss briefly about our current projects, its motives, and so on.
+- Presentation Discussion Regarding OpenVirus which is a team of volunteers who build software to query the scientific literature automatically in large amount.
+- We will explore the technology and the issues:
+   - where can you find science?
+   - what's its value? hoe can it be used?
+   - how much is hidden by the punishers?
+   - how can you do this yourself?
+
+### Date: 18th Feb. 2021
+### Participants: PMR, Ayush, Dheeraj, Vasant, Ambreen, Shweata, Radhu, Kanishka 
+### Key Points
+- Flash Forward Workshop. This will be a workshop where
+   - we will demo the technology
+   - discuss what the world would like to be able to do. This includes non-English languages.
+- PMR will introduce current project EO, past projects climate and epidemics ? demo is specific topic of invasive species ? theme invasive species ? introductions ?
+[St Edmunds Game - Gita. Present science to non-scientists. Fun! Involved. May 2021]
+- Presentation discussion of openVirus:
+   - Shweata (Textmining software and community - Introduction) - 5 min.
+   - Ambreen (Her experience, initial results and machine learning 101 - 5 min.
+- What interns can present (CEVOpen - Invasive species theme):
+   - Kanishka - Intro to Invasive species project - 2 min. recorded video
+   - Talha - Megapublishers and Manual search of scientific literature - 2 min.
+   - Radhu - Intro to Wikidata, Invasive species dictionary creation demo - 2 min.
+   - Vasant - Jupyter Notebook demo - data display (histograms, cooccurrence) - 2 min
+   - Ayush - pygetpapers demonstration - 5 min.
+
+
+### Date: 22nd Feb. 2021
+### Participants: PMR, GY, Ayush, Talha, Vasant, Ambreen, Radhu, Kanishka 
+### Key Points
+
+### Date: 25th Feb. 2021
+### Participants: PMR, Ayush, Talha, Vasant, Ambreen, Shweata, Radhu
+### Key Points
 
 
 
