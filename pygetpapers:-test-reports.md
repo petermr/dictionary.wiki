@@ -125,7 +125,7 @@ optional arguments:
   --onlypreprints       Get only preprints (Only works with --webscraping)
   --onlyreviews         Get only review papers (Only works with --webscraping)
 ```
--Example query: `python main.py -q "Medicinal Activities" -k 50 -m -o output_test` 
+- Example query: `python main.py -q "Medicinal Activities" -k 50 -m -o output_test` 
 
 
 - This query created "output_test" in the current directory which we define in the path.
