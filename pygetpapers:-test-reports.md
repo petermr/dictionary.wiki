@@ -153,7 +153,7 @@ optional arguments:
 - run command on cmd: python main.py --help
 - run query: python main.py -q "invasive plant species" -k 100 -m -o plantinvasivepaper
 - a folder was created plantinvasivepaper which had 100 papers both the .XML and .pdf 
-- no error 
+- no error
 
 
 
