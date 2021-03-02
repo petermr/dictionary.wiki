@@ -125,7 +125,7 @@ optional arguments:
   --onlypreprints       Get only preprints (Only works with --webscraping)
   --onlyreviews         Get only review papers (Only works with --webscraping)
 ```
--Example query: 'python main.py -q "Medicinal Activities" -k 50 -m -o output_test` 
+-Example query: `python main.py -q "Medicinal Activities" -k 50 -m -o output_test` 
 -This query created "output_test" in the current directory which we define in the path
 -A folder `papers` was created within "output_test" where both the `.XML` and `.pdf` of 50 papers were downloaded. The corresponding pickle files were also created for each paper.
 -`.csv` file with PMC id, HTML link, pdf link, title, and the author info was created in papers
