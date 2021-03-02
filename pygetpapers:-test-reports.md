@@ -24,8 +24,9 @@
 
 ### Tester 2: Shweata N. Hegde
 ### OS: Windows 10
+### Date: 2021-03-02
 #### Prerequisites 
-- git clone git clone https://github.com/petermr/dictionary.git
+- git clone `git clone https://github.com/petermr/dictionary.git`
 - open command line and `cd` to `dictionary/pygetpapersdev`
 - install required modules using pip on the cmd 
   `pip install -r requirements.txt`
