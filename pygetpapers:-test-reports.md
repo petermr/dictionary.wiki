@@ -141,14 +141,12 @@ optional arguments:
 
 
 
+### Tester 4: Kanishka Parashar
+### OS: Windows 10
+#### Running pygetpapers in commandline 
+### 3 March 2021
 
-###Tester4: Kanishka Parashar
 
-###Operating System: Windows10
-
-###Running pygetpapers in commandline
-
-###Date:02/03/2021
 - cloned the repo to local device using git command: https://github.com/petermr/dictionary.git
 - open commandline and change cd to: cd dictionary/pygetpapersdev
 - install using pip: pip install -r requirements.txt
