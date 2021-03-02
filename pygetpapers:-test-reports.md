@@ -142,17 +142,20 @@ optional arguments:
 
 
 
-###Tester: Kanishka Parashar
+###Tester4: Kanishka Parashar
+
 ###Operating System: Windows10
+
 ###Running pygetpapers in commandline
+
 ###Date:02/03/2021
-*cloned the repo to local device using git command: https://github.com/petermr/dictionary.git
-*open commandline and change cd to: cd dictionary/pygetpapersdev
-*install using pip: pip install -r requirements.txt
-*run command on cmd: python main.py --help
-*run query: python main.py -q "invasive plant species" -k 100 -m -o plantinvasivepaper
-*a folder was created plantinvasivepaper which had 100 papers both the .XML and .pdf 
-*no error 
+- cloned the repo to local device using git command: https://github.com/petermr/dictionary.git
+- open commandline and change cd to: cd dictionary/pygetpapersdev
+- install using pip: pip install -r requirements.txt
+- run command on cmd: python main.py --help
+- run query: python main.py -q "invasive plant species" -k 100 -m -o plantinvasivepaper
+- a folder was created plantinvasivepaper which had 100 papers both the .XML and .pdf 
+- no error 
 
 
 
