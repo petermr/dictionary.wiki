@@ -158,4 +158,49 @@ optional arguments:
 
 
 
+### Tester 5: Talha Hasan
+### OS: Windows 10
+#### Running pygetpapers in commandline 
+- cloned the repository to the device using the git command: `git clone https://github.com/petermr/dictionary.git`
+- changed the working directory using `cd` to: `cd dictionary/pygetpapersdev`
+- installed requirement module using pip: `pip install -r requirements.txt`
+- Running pygetpapers on commandline: `python main.py --help`
+##### Output
+```
+C:\Users\talha hasan\dictionary\pygetpapersdev>python main.py --help
+usage: main.py [-h] [-q QUERY] [-k LIMIT] [-o OUTPUT] [-v] [-p FROMPICKLE] [-m] [--api | --webscraping]
+               [--onlyresearcharticles | --onlypreprints | --onlyreviews]
 
+Welcome to Pygetpapers. -h or --help for help
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -q QUERY, --query QUERY
+                        Add the query you want to search for. Enclose the query in quotes.
+  -k LIMIT, --limit LIMIT
+                        Add the number of papers you want. Default =100
+  -o OUTPUT, --output OUTPUT
+                        Add the output directory url. Default is the current working directory
+  -v, --onlyquery       Only makes the query and stores the result.
+  -p FROMPICKLE, --frompickle FROMPICKLE
+                        Reads the picke and makes the xml files. Takes the path to the pickle as the input
+  -m, --makepdf         Also makes pdf files for the papers. Works only with --api method.
+  --api                 Get papers using the official EuropePMC api
+  --webscraping         Get papers using the scraping EuropePMC. Also supports getting only research papers, preprints
+                        or review papers.
+  --onlyresearcharticles
+                        Get only research papers (Only works with --webscraping)
+  --onlypreprints       Get only preprints (Only works with --webscraping)
+  --onlyreviews         Get only review papers (Only works with --webscraping)
+```
+- the example query used to download test papers on the topic plant compounds: `python main.py -q "plant compounds" -k 20 -m -o plantcomp` 
+
+
+- This query created "plantcomp" in the current directory which we define in the path.
+
+- the folder was automatically created named `papers` inside the folder "plantcomp" where both the `.XML` and `.pdf` of 50 papers related to plant compounds were downloaded, along with its pickle file
+- no errors
+
+#### Comments
+
+- A basic step guide is required for the beginners
