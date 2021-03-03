@@ -280,6 +280,7 @@ optional arguments:
 ```
 
 - Example query: `python main.py -q "plant part" -k 20 -m -o plantpart`
+- A folder called "plant-part" was created where both the .XML and .pdf of 20 papers were downloaded.
 - No errors
 
 
