@@ -279,7 +279,7 @@ optional arguments:
 
 ```
 
-
+- Example query: `python main.py -q "plant part" -k 20 -m -o plantpart`
 - No errors
 
 
