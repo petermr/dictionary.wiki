@@ -112,7 +112,8 @@ Traceback (most recent call last):
     for paper in output_dict["responseWrapper"]["resultList"]["result"]:
 TypeError: 'NoneType' object is not subscriptable
 ```
-- The above query had only 44 hits (manually searched epmc) and the software didn't get the results when I specified 50 papers (i.e., -k 50). 
+- The above query had only 44 hits (manually searched epmc) and the software didn't get the results when I specified 50 papers (i.e., -k 50).
+#### Update: The error has been resolved in the new version of `pygetpapers` 
 ### Tester 3: Radhu Ladani
 ### OS: Windows 10
 #### Running pygetpapers in commandline 
