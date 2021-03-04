@@ -94,7 +94,7 @@ optional arguments:
 
 #### Error: 
 ```
-C:\Users\shweata\dictionary\pygetpapersdev>python main.py -q "anthoceros agrestis" -k 50 -m -o anthoceros
+C:\Users\shweata\dictionary\pygetpapersdev>python main.py -q "anthoceros agrestis" -k 50 -m -o "anthoceros"
 */Building the Query*/
 */Making the Request to get all hits*/
 */Got the Content*/
