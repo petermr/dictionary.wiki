@@ -91,6 +91,28 @@ optional arguments:
  #### Comments
 - It might be useful to add a timer to know how much time it takes download each paper. 
 
+
+#### Error: 
+```
+C:\Users\shweata\dictionary\pygetpapersdev>python main.py -q "anthoceros agrestis" -k 50 -m -o anthoceros
+*/Building the Query*/
+*/Making the Request to get all hits*/
+*/Got the Content*/
+*/Building the Query*/
+*/Making the Request to get all hits*/
+*/Got the Content*/
+Traceback (most recent call last):
+  File "C:\Users\shweata\dictionary\pygetpapersdev\main.py", line 375, in <module>
+    callpygetpapers.handlecli()
+  File "C:\Users\shweata\dictionary\pygetpapersdev\main.py", line 358, in handlecli
+    self.apipaperdownload(args.query, args.limit,
+  File "C:\Users\shweata\dictionary\pygetpapersdev\main.py", line 298, in apipaperdownload
+    query_result = self.europepmc(query, size)
+  File "C:\Users\shweata\dictionary\pygetpapersdev\main.py", line 122, in europepmc
+    for paper in output_dict["responseWrapper"]["resultList"]["result"]:
+TypeError: 'NoneType' object is not subscriptable
+```
+- The above query had only 44 hits (manually searched epmc) and the software didn't get the results when I specified 50 papers (i.e., -k 50). 
 ### Tester 3: Radhu Ladani
 ### OS: Windows 10
 #### Running pygetpapers in commandline 
