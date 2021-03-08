@@ -284,9 +284,66 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 - get familiars with the BigBlueButton
   
 ### Date: 25th Feb. 2021
-### Participants: PMR, GY, Ayush, Talha, Vasant, Ambreen, Shweata, Radhu, Kanishka 
+### Participants: PMR, GY, Ayush, Talha, Vasant, Ambreen, Shweata, Radhu
 ### Key Points
-- Day of Flash Forward Workshop 
+- Day of Flash Forward Workshop
+ 
+### Date: 1st March 2021
+### Participants: PMR, GY, Ayush, Talha, Vasant, Dheeraj, Shweata, Radhu, Kanishka 
+### Key Points
+- review of FlashForward presentations
+- review of personal commitments (interns) including their College Schedule, Exams and other things.
+- alpha testing -> Preliminary tests for software.
+   - Every interns have to do testing of `pygetpapers` and recording in detail what they did. Good documented testing is one of the absolutely essential aspects to software.
+- `pyamisearch` works and needs alpha-testing. It will be used on `sections`. Currently we can extract given sections quite well . There are a number of short, important subsections and each intern can take one.
+   - acknowledgements
+   - conflict of interest
+   - ethics statements
+   - author contributions
+- CEVOpen at StEds. Event in Cambridge ca 2021-05-01 showing our projects and software to Cambridge students, researchers and faculty. Many are NOT scientists. This will be interactive and may have a game format. We need all interns to be completely fluent in
+   - installation
+   - tutorial materials and examples
+   - management (perhaps within teams)
+   - There may be a "dry run" about 2021-04-01 with volunteers (e.g. from Wikipedia)
+#### Immediate tasks
+- Everyone must be prepared to alpha-test `pygetpapers` and give feedback [pygetpapers: test reports](https://github.com/petermr/dictionary/wiki/pygetpapers:-test-reports).
+
+### Date: 3rd March 2021
+### Participants: PMR, Ayush, Talha, Vasant, Dheeraj, Shweata, Radhu, Kanishka, Ambreen 
+### Key Points
+- review Ayush's work: Updated pygetpapers with options to make json and make csv on demand. Also added time elpased to pygetpapers.
+- review of Wikipages [Dictionary wikipages](https://github.com/petermr/CEVOpen/wiki) for dictionaries. Everyone should have 1-2 dictionaries and summarize progress and problems.
+   - Radhu: `plant` and `activity` 
+   - Kanishka: `Invasive species`
+   - Talha: `compound` and `plant material history`
+   - Vasant: `Plant parts` and 'genotype`
+- some skills will frequently need. so we have to can learning them by web tutorials and community self-help and set up Wiki pages for each:
+   - Programming: Regular Expressions
+   - Programming: Globbing
+   - Programming: Xpath
+   - Programming: JSON
+   - Programming: XML
+   - Programming: grep
+- Each page should help newcomers learn these techniques. we don't have to write a tutorial - it's more useful to point to good (often interactive) tutorials. It's also useful to point out the things which we found difficult.
+- Discussed the structure of projects in Python. We looked at the project structure of `pyami.ini`, a project in which PMR is involved.
+- Kanishka: Project Manager( maintain a wikipages for the testing of `pyamisearch` and asking people to put their tests and update this documents) 
+#### Immediate tasks
+- Every intern's have to check whether their dictionaries are capable to do `ami search` or not.  
+- verify you can run <openDiagram>/physchem/python/util.py
+- install `pyami.ini` to your "home" directory. I don't know where this is on Windows. This will need to be customised to define
+   - where your dictionaries are
+   - where your project/s are
+- try to use symbols where possible
+- run: `python <your path>/util.py`
+- keep editing till it shows your dictionaries
+#### Suggestion to all
+- If any one has a any error then create issue on Github [https://github.com/petermr/dictionary/issues](https://github.com/petermr/dictionary/issues) and give a link of issue on Slack.
+- After issue has been resolved please add the problem encountered and the accepted solution to the wiki. Also please don't delete issues even after issue has been resolved because other fellows might encounter the same problem.
+
+
+
+
+
 
  
 
