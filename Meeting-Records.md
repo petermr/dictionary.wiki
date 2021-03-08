@@ -316,7 +316,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
    - Radhu: `plant` and `activity` 
    - Kanishka: `Invasive species`
    - Talha: `compound` and `plant material history`
-   - Vasant: `Plant parts` and 'genotype`
+   - Vasant: `Plant parts` and `genotype`
 - some skills will frequently need. so we have to can learning them by web tutorials and community self-help and set up Wiki pages for each:
    - Programming: Regular Expressions
    - Programming: Globbing
