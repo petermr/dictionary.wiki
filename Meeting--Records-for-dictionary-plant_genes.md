@@ -7,4 +7,4 @@
 - With the help of the provided locus id we will be finding for the synonyms.
 - With the help of respective literature will be looking for the synonym of genes.
 - By the use of Text mining tools we will get to know about the plant other than Arabidopsis thaliana having the same genes.
-- In the future we may also use Cannabis sativus for the same study.
+- In the future we may also use Cannabis sativa for the same study.
