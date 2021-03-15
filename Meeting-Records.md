@@ -339,7 +339,35 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 #### Suggestion to all
 - If any one has a any error then create issue on Github [https://github.com/petermr/dictionary/issues](https://github.com/petermr/dictionary/issues) and give a link of issue on Slack.
 - After issue has been resolved please add the problem encountered and the accepted solution to the wiki. Also please don't delete issues even after issue has been resolved because other fellows might encounter the same problem.
-
+### Date: 8th March 2021
+### Participants: PMR, GY, Ayush, Talha, Vasant, Shweata, Radhu, Kanishka
+### Key Points
+- Standup by interns 
+- Review of the individual tasks, Interns to come up with their own dictionaries and projects.
+   - creation with SPARQL
+   - editing  and problems of existing dictionaries
+### Date: 11th March 2021
+### Participants: PMR, Vasant, Dheeraj, Shweata, Radhu, Kanishka
+### Key Points 
+- Standup by each interns.
+- Review of dictionaries
+   - whether all SPARQL results have been downloaded and have been converted with `amidict`
+   - each entry should have attributes:
+      - term
+      - name
+      - wikidataID
+      - wikidataURL
+      - en-wikidataURL
+      - en-description 
+   - each entry may have children:
+      - EN-`synonym's` (optional `xml:lang` attribute)
+      - non-EN `synonym's`(`xml:lang` mandatory)
+      - non-EN `description` (one per language, with `xml:lang`)
+      - `related` - e.g. non-EN Wikipedia pages
+   - `entry's` may also have
+      - `p` attributes for properties
+      - `q` attributes for items
+   
 
 
 
