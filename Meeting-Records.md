@@ -377,7 +377,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
       - `p` attributes for properties
       - `q` attributes for items
 
-#### Immediate tasks
+- #### Immediate tasks
 - please checkout `openDiagram` and run latest `search_lib.py`:
    - `cd physchem/python`
    - `python search_lib.py`
