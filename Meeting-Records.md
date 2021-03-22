@@ -346,6 +346,15 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 - Review of the individual tasks, Interns to come up with their own dictionaries and projects.
    - creation with SPARQL
    - editing  and problems of existing dictionaries
+- Potential use of dictionary of genes.
+   - identifying articles (IR)
+   - annotating genes in articles (IE)
+   - linking to Wikidata
+   - translating synonyms
+- Discussed the recent problem that we encountered with SPARQL query, as reported by Talha & Radhu( We can't downloads Large URL of endpoints so we have to download endpoints into the different part and then merge manually)
+- #### Immediate tasks
+- Every intern's dictionary wikipages created on "CEVOpen" repository and should records update and issues related dictionary
+
 ### Date: 11th March 2021
 ### Participants: PMR, Vasant, Dheeraj, Shweata, Radhu, Kanishka
 ### Key Points 
@@ -367,6 +376,36 @@ We need a little more detail (perhaps an extra line or two) where decisions were
    - `entry's` may also have
       - `p` attributes for properties
       - `q` attributes for items
+
+#### Immediate tasks
+- please checkout `openDiagram` and run latest `search_lib.py`:
+   - `cd physchem/python`
+   - `python search_lib.py`
+- This should create graphs of occurrences of chemicals. click on the destroy-window button to move to next edit the file `search_lib` to reference your dictionary and your corpus choose sections that are likely to contain words then run your search and be prepared to demonstrate to us. We want to see all 4(6) dictionaries in action.
+
+### Date: 15th March 2021
+### Participants: PMR, GY, Ayush, Talha, Vasant, Ambreen, Shweata, Radhu
+### Key Points
+- A brief discussion on Regular expressions (RegExp)
+- Discussed the current status of each member's Dictionary
+- Reviewed `invasive species` dictionary updated by Kanishka. Synonyms, IUCN status and taxon id need to be added.
+- Reviewed `Activity` dictionary updated by Radhu. Synonyms and language equivalents need to be added.
+- PMR Debugging people's problems while running `search_lib.py` using share screen
+
+### Date: 18th March 2021
+### Participants: PMR, Ayush, Talha, Dheeraj, Vasant, Shweata, Radhu, Kanishka 
+### Key Points
+- Communal review of pygetpapers including installation and alpha testing review of each interns:
+   - `--update` option is unclear with what is meant to do 
+   - downloading additional types of file such as `--pdf` could download PDF file to an existing repository 
+- it is essential that all the options common to `getpapers` and `pygetpapers` are IDENTICAL.
+-In `getpapers` the `-f <filename>` option creates a LOG file. In `pygetpapers` this has a completely different operation "frompickle" .
+-Log levels and messages:
+  -The current `pygetpapers` is verbose, relatively uninformative, and cannot be altered. Most of it would be `debug D` or `trace T`.
+- Users of `getpapers` will expect 16 flags to be present in `pygetpapers`.
+   - if present in `pygetpapers` these should have the SAME syntax as `getpapers` . The operation should ideally be the same. If enhanced or restricted this should be noted
+   - if NOT present in `pygetpapers` these flags should be reserved for future use.
+  - Flags should NOT be used for different purposes.
    
 
 
