@@ -385,11 +385,12 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 ### Date: 15th March 2021
 ### Participants: PMR, GY, Ayush, Talha, Vasant, Ambreen, Shweata, Radhu
 ### Key Points
-- A brief discussion on Regular expressions (RegExp)
 - Discussed the current status of each member's Dictionary
+- Review of each dictionary if each contains name, term, wikidata ID, wikidata label, description, wkipedia UR
 - Reviewed `invasive species` dictionary updated by Kanishka. Synonyms, IUCN status and taxon id need to be added.
 - Reviewed `Activity` dictionary updated by Radhu. Synonyms and language equivalents need to be added.
 - PMR Debugging people's problems while running `search_lib.py` using share screen
+- A brief discussion on Regular expressions (RegExp)
 
 ### Date: 18th March 2021
 ### Participants: PMR, Ayush, Talha, Dheeraj, Vasant, Shweata, Radhu, Kanishka 
