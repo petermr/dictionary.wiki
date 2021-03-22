@@ -352,7 +352,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
    - linking to Wikidata
    - translating synonyms
 - Discussed the recent problem that we encountered with SPARQL query, as reported by Talha & Radhu( We can't downloads Large URL of endpoints so we have to download endpoints into the different part and then merge manually)
-- #### Immediate tasks
+#### Immediate tasks
 - Every intern's dictionary wikipages created on "CEVOpen" repository and should records update and issues related dictionary
 
 ### Date: 11th March 2021
@@ -376,8 +376,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
    - `entry's` may also have
       - `p` attributes for properties
       - `q` attributes for items
-
-- #### Immediate tasks
+#### Immediate tasks
 - please checkout `openDiagram` and run latest `search_lib.py`:
    - `cd physchem/python`
    - `python search_lib.py`
