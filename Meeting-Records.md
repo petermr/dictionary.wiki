@@ -406,6 +406,34 @@ We need a little more detail (perhaps an extra line or two) where decisions were
    - if present in `pygetpapers` these should have the SAME syntax as `getpapers` . The operation should ideally be the same. If enhanced or restricted this should be noted
    - if NOT present in `pygetpapers` these flags should be reserved for future use.
   - Flags should NOT be used for different purposes.
+
+### Date: 22nd March 2021
+### Participants: PMR, GY, Ayush, Talha, Shweata, Radhu
+### Key Points
+- Standup by interns (those who are present)
+- Review of `pygetpapers` with new version and new flag addition
+- Review of `search_lib` in (`openDiagram`)
+- `ami` `search_lib` is working with facets of **dictionary**, **corpus** and **section** and runs quickly on small corpus
+- We tested Talha Hasan and Radhu Ladani and Shweata Hegde dictionaries and they worked excellently!
+- We understand Concepts of Data Science in our project
+- Explanation of **Natural Language ToolKit** and **Natural Language Processing** by PMR
+#### Immediate tasks
+- Talha Hasan please make Wiki page for EPMC(Explore synonyms on EPMC)
+- Radhu Ladani make wiki page for Natural Language ToolKit(NLTK) https://github.com/petermr/openDiagram/wiki/Natural-Language-Toolkit-(NLTK)
+
+### Date: 25th March 2021
+### Participants: PMR, Talha, Vasant, Radhu, Kanishka 
+### Key Points
+- Standup by each interns
+- Minicorpora Review with each intern's dictionary 
+- We downloads the 200 paper for each dictionary's topic  using `getpapers` and then did section for `ami search` 
+   - Radhu: Test `Plant` & `Activity` dictionary with `ami search_lib` here `Activity` dictionary worked perfectly but We need to update `Plant` dictionary to work with `ami search_lib`
+   - Kanishka: Test `Invasive_species` dictionary with Minicorpora `oil186` & `Invasive Plant species`
+   - Vasant: Test `Plant Parts` 
+   - Talha: Test `Plant Compound`
+- Understand The Database system and the Five Laws of Library Science of S. R. Ranganathan by PMR
+
+
    
 
 
