@@ -442,7 +442,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 ### Participants: PMR, GY, Ayush, Talha, Vasant, Ambreen, Kanishka, Shweata, Radhu
 ### Key Points
 - Update of St Edmunds Game & Project's Software to Gita ma'am by PMR including `search_lib` `pygetpapers` and their working
-- Review of `search_lib` with multilingual (English, Hindi, Urdu) with the different Dictionary `Activity`, `Plant_Part`, `Plant_Compound` 
+- Review of `search_lib` with multilingual (English, Hindi, Urdu) with the different Dictionary `Activity`, `Plant_Part`, `Plant_Compound`, `Plant_genus`
 - Review of `pygetpapers` by Ayush including latest version, debug log-level, supplementary files, CSV file contain title & full column as well.
 - Every intern's Stand up.
 - Debugging the `Search_lib` for the command line so every body test on their system 
