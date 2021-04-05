@@ -386,7 +386,7 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 ### Participants: PMR, GY, Ayush, Talha, Vasant, Ambreen, Shweata, Radhu
 ### Key Points
 - Discussed the current status of each member's Dictionary
-- Review of each dictionary if each contains name, term, wikidata ID, wikidata label, description, wkipedia UR
+- Review of each dictionary if each contains name, term, wikidata ID, wikidata label, description, Wikipedia URL
 - Reviewed `invasive species` dictionary updated by Kanishka. Synonyms, IUCN status and taxon id need to be added.
 - Reviewed `Activity` dictionary updated by Radhu. Synonyms and language equivalents need to be added.
 - PMR Debugging people's problems while running `search_lib.py` using share screen
@@ -438,6 +438,41 @@ We need a little more detail (perhaps an extra line or two) where decisions were
 - Kanishka & Radhu work's Review Regarding their dictionary
 - Review of `pygetpapers` by Ayush
 - Review of `Search_lib` by PMR
+### Date: 5th April 2021
+### Participants: PMR, GY, Ayush, Talha, Vasant, Ambreen, Kanishka, Shweata, Radhu
+### Key Points
+- Update of St Edmunds Game & Project's Software to Gita ma'am by PMR including `search_lib` `pygetpapers` and their working
+- Review of `search_lib` with multilingual (English, Hindi, Urdu) with the different Dictionary `Activity`, `Plant_Part`, `Plant_Compound` 
+- Review of `pygetpapers` by Ayush including latest version, debug log-level, supplementary files, CSV file contain title & full column as well.
+- Every intern's Stand up.
+- Debugging the `Search_lib` for the command line so every body test on their system 
+   - Query: `python search_lib.py --dict  --sect  --proj` 
+   - Example: `python search_lib.py --dict country --sect introduction method --proj oil186`
+- `--help` will give you the following output to understand the query structure 
+```
+C:\Users\DELL\Radhu\openDiagram\physchem\python>python search_lib.py --help
+running search main
+usage: search_lib.py [-h] [--dict DICT [DICT ...]] [--sect SECT [SECT ...]] [--proj PROJ [PROJ ...]] [--patt PATT [PATT ...]]
+
+Search sections with dictionaries and patterns
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --dict DICT [DICT ...]
+                        dictionaries to search with (lookup table from JSON (NYI); empty gives list
+  --sect SECT [SECT ...]
+                        sections to search; empty gives all (Not yet tested
+  --proj PROJ [PROJ ...]
+                        projects to search; empty will exit
+  --patt PATT [PATT ...]
+                        patterns to search with; regex may need quoting
+```
+- Dictionary `Activity`, `Plant_Parts`, 'Plant_compound` , `country`, work excellently with the `search_lib`
+#### Immediate tasks
+- everyone need to do Alpha testing of `pygetpapers` and make a report on wikipage
+- everyone need to do `search_lib` with their dictionary on own system 
+ 
+ 
 
 
 
