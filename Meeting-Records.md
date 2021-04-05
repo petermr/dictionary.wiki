@@ -432,6 +432,14 @@ We need a little more detail (perhaps an extra line or two) where decisions were
    - Vasant: Test `Plant Parts` 
    - Talha: Test `Plant Compound`
 - Understand The Database system and the Five Laws of Library Science of S. R. Ranganathan by PMR
+### Date: 29th March 2021 (HOLIDAY MONDAY VOLUNTARY)
+### Participants: PMR, Dheeraj, Ayush, Radhu, Kanishka 
+### Key Points
+- Kanishka & Radhu work's Review Regarding their dictionary
+- Review of `pygetpapers` by Ayush
+- Review of `Search_lib` by PMR
+
+
 
 
    
