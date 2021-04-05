@@ -467,7 +467,7 @@ optional arguments:
   --patt PATT [PATT ...]
                         patterns to search with; regex may need quoting
 ```
-- Dictionary `Activity`, `Plant_Parts`, `Plant_compound` , `country`, work excellently with the `search_lib`
+- Dictionary `Activity`, `Plant_Parts`, `Plant_compound`, `country` work excellently with the `search_lib`
 #### Immediate tasks
 - everyone need to do Alpha testing of `pygetpapers` and make a report on wikipage
 - everyone need to do `search_lib` with their dictionary on own system 
