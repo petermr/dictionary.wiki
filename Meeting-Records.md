@@ -499,7 +499,7 @@ optional arguments:
 ### Date: 12th April 2021
 ### Participants: PMR, Talha, Kanishka, Radhu
 ### Key Points
-- We are starting to come up with a unified Dictionary Naming Scheme
+- We are starting to come up with a Dictionary Naming Scheme
 - Every dictionary should have a name which is `lowercase_underscore` and `a title which contains this value`
 - Review the dictionary `activity`, `plant`, `invasive_plant`, `plant_compound`
    - We make sure that dictionary works and has standard attributes
