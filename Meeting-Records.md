@@ -471,6 +471,39 @@ optional arguments:
 #### Immediate tasks
 - everyone need to do Alpha testing of `pygetpapers` and make a report on wikipage
 - everyone need to do `search_lib` with their dictionary on own system 
+### Date: 8th April 2021
+### Participants: PMR, Ayush, Talha, Vasant, Dheeraj, Shweata, Radhu
+### Key Points
+- UTF-8 is a variable-width character encoding used for communication discussed by PMR.
+- Every intern's Stand up
+- Feedback of `pygetpapers` by Ayush based on [Alpha Test Reports](https://github.com/petermr/pygetpapers/wiki/Reports-for-testers) and continue worked on `--restart` and `--update` for better improvement 
+- We will introduced Tutorials Documentation for `pygetpapers` so people can understand well!(Volunteers Intern's worked on this with Ayush)
+- Review of `Search_lib.py` with different dictionary and demo set.
+   - The scheme is: `search SECTIONS in PROJECTS with (DICTIONARIES and/or PATTERNS) with (DISPLAY and/or ANALYSIS) options`
+   - `python search_lib.py --demo` gives different project and we have to choose from `'ethics', 'luke', 'plant_parts', 'worcester', 'word'`
+   - Alpha code for searching document corpus [SEARCH TUTORIAL](https://github.com/petermr/openDiagram/blob/master/physchem/python/SEARCH.md)
+- PMR explain file manager of `search_lib`, Standard-graph(matplotlib, seaborn) for graphical visualization
+- PMR explain supervised learning concepts in our project, powerful way of classifying section
+- dictionary review `activity`, `plant`, `plant_part`, `plant_compound` `disease` 
+   - Everyone make sure they have a dictionary that works and has standard attributes
+      - `name`
+      - `term`
+      - `wikidataID` (if known)
+      - `wikipediaPage` (if known)
+      - `description` (EN)  
+- Every dictionary should have a name which is `lowercase_underscore` and `a title which contains this value`
+#### Immediate tasks
+- Everyone make sure they have only ONE top level *.xml file for their dictionary .
+- This should have a name with is LOWERCASE (and optional UNDERSCORES) ONLY
+- It should be the same as the title attribute in the dictionary
+- Every dictionary should also have a minicorpus which contains content enriched in its terms. Please check that your minicorpus works with your dictionary.
+
+
+ 
+
+
+
+
  
  
 
