@@ -496,8 +496,26 @@ optional arguments:
 - Everyone make sure they have only ONE top level *.xml file for their dictionary .
 - This should have a name with is LOWERCASE (and optional UNDERSCORES) ONLY
 - It should be the same as the title attribute in the dictionary
-- Every dictionary should also have a minicorpus which contains content enriched in its terms. Please check that your minicorpus works with your dictionary.
-
+### Date: 12th April 2021
+### Participants: PMR, Talha, Kanishka, Radhu
+### Key Points
+- We are starting to come up with a unified Dictionary Naming Scheme
+- Every dictionary should have a name which is `lowercase_underscore` and `a title which contains this value`
+- Review the dictionary `activity`, `plant`, `invasive_plant`, `plant_compound`
+   - We make sure that dictionary works and has standard attributes
+      - `name`
+      - `term`
+      - `wikidataID` 
+      - `wikipediaPage`
+      - `description`
+  - and children:
+      - `<description xml:lang...>` (optional)
+      - `<synonym>` (optional)
+      - `<synonym xml:lang...>`
+      - `<related ...>` (optional)
+#### Immediate tasks
+-Every dictionary should also have a minicorpus which contains content enriched in its terms. Please check that your minicorpus works with your dictionary.
+-Talha: create a document and maintain the current record of each dictionary including minicorpus, file name, location etc. 
 
  
 
