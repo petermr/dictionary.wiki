@@ -517,6 +517,11 @@ optional arguments:
 - Every dictionary should also have a minicorpus which contains content enriched in its terms. Please check that your minicorpus works with your dictionary.
 - Talha: create a document and maintain the current record of each dictionary including minicorpus, file name, location etc. 
 
+### Date: 15th April 2021
+### Participants: PMR, GY, Ayush, Talha, Vasant, Dheeraj, Shweata, Kanishka, Radhu
+### Key Points
+-
+
  
 
 
