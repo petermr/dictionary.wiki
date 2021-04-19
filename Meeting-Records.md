@@ -520,7 +520,30 @@ optional arguments:
 ### Date: 15th April 2021
 ### Participants: PMR, GY, Ayush, Talha, Vasant, Dheeraj, Shweata, Kanishka, Radhu
 ### Key Points
--
+- Standup by each interns.
+- `pygetpapers` review by ayush and demonstration of on commandline to gita ma'am.
+- Ayush explain the `--restart` and `--update` and create tutorial documentation of pygetpapers ([Documentation](https://github.com/petermr/pygetpapers/blob/main/README.md))
+- Dictionary review( `activity`, `plant_part`, `invasive_plant` , `plant_compound`) of each interns and convert then into the standard format
+- `search_lib` review by each intern to PMR by screen sharing.
+- [THESIS strategy](https://github.com/petermr/CEVOpen/wiki/THESIS-strategy)For interns (Radhu, Kanishka, Vasant, Talha)
+#### Immediate tasks
+- everyone need to do testing of `search_lib` and make a report on wikipage [Wikipage for report](https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib)
+- To learn `grep` tool so it will help in this project
+- everyone make sure that their respective wikipages of dictionaries are upto date. 
+### Date: 19th April 2021
+### Participants: PMR, Talha, Vasant, Dheeraj, Kanishka, Radhu
+### Key Points
+- Reports from alpha testers on `pyami (search_lib) - commandline` [https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib](https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib)
+- Each intern explain working of `search-lib` with their dictionary and also gives feedback 
+- PMR told to analyze each and every `fgealse positive` and `false negative` values in the `search_lib` result and list them
+- Review current state of dictionaries and PMR told changes to respective owner for their dictionary.
+- PMR suggest tools such as `WEKA`, `R programming`, `python pandas`, `Excel` for statistical analysis including frequency annotations
+- Review of `AMI gui.py` [Code](https://github.com/petermr/openDiagram/blob/master/physchem/python/gui.py) (This is experimental but will develop into a GUI for The Game) for quick result analysis 
+
+
+
+
+
 
  
 
