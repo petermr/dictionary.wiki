@@ -539,6 +539,33 @@ optional arguments:
 - Review current state of dictionaries and PMR told changes to respective owner for their dictionary.
 - PMR suggest tools such as `WEKA`, `R programming`, `python pandas`, `Excel` for statistical analysis including frequency annotations
 - Review of `AMI gui.py` [Code](https://github.com/petermr/openDiagram/blob/master/physchem/python/gui.py) (This is experimental but will develop into a GUI for The Game) for quick result analysis 
+### Date: 19th April 2021
+### Participants: PMR, Talha, Vasant, Dheeraj, Kanishka, Radhu
+### Key Points
+- Reports from alpha testers on `pyami (search_lib) - commandline` [https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib](https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib)
+- Each intern explain working of `search-lib` with their dictionary and also gives feedback 
+- PMR told to analyze each and every `fgealse positive` and `false negative` values in the `search_lib` result and list them
+- Review current state of dictionaries and PMR told changes to respective owner for their dictionary.
+- PMR suggest tools such as `WEKA`, `R programming`, `python pandas`, `Excel` for statistical analysis including frequency annotations
+- Review of `AMI gui.py` [Code](https://github.com/petermr/openDiagram/blob/master/physchem/python/gui.py) (This is experimental but will develop into a GUI for The Game) for quick result analysis 
+### Date: 22nd April 2021
+### Participants: PMR, Talha, Vasant, Dheeraj, Ayush, Kanishka, Radhu
+### Key Points
+- Review of pygetpapers by Ayush and he's focusing on europe-pmc.py where we can run command without giving specific output file and also the aspect of multiprocessing so code become more precise 
+- Ayush also discuss the points of `gui.py` tools 
+- PMR discuss the `gui.py` tool including different parameter of code such as `tkinter`, `button`, `dictionary`, `label`
+- in `gui.py` we define dictionary `invasive_plant`, `eoplant_part` and `country` and by alteration we are going to modifying the program as well as it's framework
+- Review of each intern's dictionary: - adding synonyms. What software do we need?, -updating  
+   - Dictionary `Activity` and `Plant`: it's up to date but once need to check english language synonyms 
+   - Dictionary `eoplant_part`: Description, Wikidata URL, Wikidata ID all should be present
+   - Dictionary `plant_compound`: Delete all the synonyms and re add new appropriate synonyms 
+   - Dictionary `invasive_plant`: Either to remove the language other than English from taxon common name Or remove comma , use any other separator
+- annotations and tooltips in non-EN languages
+- Review of miniprojects (minicorpora)[https://github.com/petermr/CEVOpen/tree/master/minicorpora](https://github.com/petermr/CEVOpen/tree/master/minicorpora)
+#### Immediate tasks
+- Vasant will create wikipages for dictionary structure including metadata of each dictionary
+- PMR suggest to learn data analysis tools such as `matplotlib` `R programming` so it will help in the project
+- Everyone has to add `README.md` page for their  respective dictionary and minicorpus
 
 
 
