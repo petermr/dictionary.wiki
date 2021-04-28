@@ -566,6 +566,21 @@ optional arguments:
 - Vasant will create wikipages for dictionary structure including metadata of each dictionary
 - PMR suggest to learn data analysis tools such as `matplotlib` `R programming` so it will help in the project
 - Everyone has to add `README.md` page for their  respective dictionary and minicorpus
+### Date: 26th April 2021
+### Participants: PMR, Talha, Dheeraj, Ayush, Kanishka, Radhu, Ambreen
+### Key Points
+- General discussion about current situation of world due to covid pandemic, lockdown, vaccine and all.
+- We are concentrating very heavily on dictionaries, minicorpora and GUI interfaces . One goal is to support "TheGame" in May.
+- Dictionary review by Screen Sharing and every interns explain their work update and demonstration of `gui.py` on their system so it's gave an whether it's working on different operating system or not.
+- We need to add `any of genus`, `geographic region`, `types of plant`, `common name` in the `plant` dictionary
+- We review `plant_genus` with SPARQL query [https://w.wiki/3DpD] for taxon common name, images
+- PMR explain the importance of Metadata and we need to add it on our dictionary
+- PMR also add the file module ethic.xml in the dictionary so `search_lib` run without any errors
+- in `gui.py` module discuss the different option so it will give desire result including checkbox, additional file browser etc
+#### Immediate tasks
+- Everyone need to add metadata to their dictionary
+- everyone need to test `gui.py` and write a report
+ 
 
 
 
