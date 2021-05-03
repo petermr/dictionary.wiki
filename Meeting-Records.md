@@ -580,7 +580,18 @@ optional arguments:
 #### Immediate tasks
 - Everyone need to add metadata to their dictionary
 - everyone need to test `gui.py` and write a report
- 
+### Date: 29th April 2021
+### Participants: PMR, Talha, Ayush, Vasant, Shweata, Kanishka, Radhu, Ambreen
+### Key Points
+- PMR discussed a Code of Conduct, everyone should agree with the document [https://www.contributor-covenant.org/version/2/0/code_of_conduct/](https://www.contributor-covenant.org/version/2/0/code_of_conduct/)
+- explanation of `gui.py` interface by PMR including all the parameter regarding dictionary, section 
+- Ayush added `html-links` in the `pygetpapers` and explain how its work 
+- `pygetpapers` working demonstration on jupyter notebook by ayush 
+- every intern's explain their respective dictionary by screen sharing and give's current updates
+- PMR suggest to write SPARQL query for additional features which we want to add it into the dictionary and then we will merge it with current dictionary
+#### Immediate tasks
+- Everyone come up with new SPARQL query for their dictionary 
+- Alpha testing of `gui.py` and write a report https://github.com/petermr/pygetpapers/wiki/Test-report-of-gui.py
 
 
 
