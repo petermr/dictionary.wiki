@@ -600,7 +600,7 @@ optional arguments:
 - PMR discuss the role of "volunteer"  in the project https://github.com/petermr/CEVOpen/blob/master/VOLUNTEERING.md
 - Standup by interns (those who are present)
 - PMR explain Search engine optimization by searching "lantana camara" and explain how's different scientific portals gives different hits
-- Review of pygetpapers by Ayush with different flag such as `--references`, `synonyme` as well as ayush explain how we use specific date criteria to search papers 
+- Review of pygetpapers by Ayush with different flag such as `--references`, `--synonyme` as well as ayush explain how we use specific date criteria to search papers 
    - `AND(First_PDATE:[2006-05-24 TO 2021-05-19])`  
    - `pygetpapers -q "(Lantana) AND (FIRST_PDATE:[2006-05-24 TO 2021-05-19])" -n`
 - PMR explain `ami-gui.py` it's `launch`, `browser` and it's different category of section 
