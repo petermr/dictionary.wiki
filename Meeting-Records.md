@@ -592,6 +592,21 @@ optional arguments:
 #### Immediate tasks
 - Everyone come up with new SPARQL query for their dictionary 
 - Alpha testing of `gui.py` and write a report https://github.com/petermr/pygetpapers/wiki/Test-report-of-gui.py
+### Date: 3rd May 2021
+### Participants: PMR, GY, Talha, Ayush, Vasant, Shweata, Kanishka, Radhu,
+### Key Points
+- PMR gives update of project to Gita ma'am and briefly discussed the progress and the future directions for the project
+- GY: New Interns are to join us from next week
+- PMR discuss the role of "volunteer"  in the project https://github.com/petermr/CEVOpen/blob/master/VOLUNTEERING.md
+- Standup by interns (those who are present)
+- PMR explain Search engine optimization by searching "lantana camara" and explain how's different scientific portals gives different hits
+- Review of pygetpapers by Ayush with different flag such as `--references`, `synonyme` as well as ayush explain how we use specific date criteria to search papers 
+   - `AND(First_PDATE:[2006-05-24 TO 2021-05-19])`  
+   - `pygetpapers -q "(Lantana) AND (FIRST_PDATE:[2006-05-24 TO 2021-05-19])" -n`
+- PMR explain `ami-gui.py` it's `launch`, `browser` and it's different category of section 
+#### Immediate tasks
+- Everybody should come up with a SPARQL query for respective dictionary
+
 
 
 
