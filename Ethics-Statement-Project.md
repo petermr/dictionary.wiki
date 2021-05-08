@@ -26,9 +26,22 @@ From a rough skim through using Windows directory search bar, I found almost all
 pygetpapers -q "stem cell" -k 100 -o e_stem_cell -x
 ami -p e_stem_cell section
 ````
-Roughly 25% of the papers had Ethics Statements. 
+Roughly 20-25% of the papers had Ethics Statements. 
 
+#### Genetically Modified Crops
 
+```
+pygetpapers -q "genetically modified crops" -k 100 -o e_genetically_modified_crops -x
+ami -p e_genetically_modified_crops section
+```
+Most of the hits were false positives (i.e., had nothing to do with GM crops). ~10-15 papers had Ethics Statement. 
+
+#### Transgenic Plants
+```
+pygetpapers -q "transgenic plants" -k 100 -o e_transgenic_plants -x
+ami -p e_transgenic_plants section
+```
+None had Ethics Statements. 
 ### Common Phrases in Ethics Statement:
 - not required/ not applicable
 ```
