@@ -13,6 +13,26 @@ Daniel Meitchen: _While the research ecosystem is moving towards increased openn
 - I wanted to get a feel for how many papers have Ethics Statements. I tried an exploratory topic-wise breakdown on a corpus of 100.
 
 #### Clinical Research related to cancer
-`pygetpapers -q "(PUB_TYPE:'Clinical Trial') AND ('cancer')" -k 100 -o e_cancer_clinical_trial -x`   \
-`ami -p e_cancer_clinical_trial section`
+```
+pygetpapers -q "(PUB_TYPE:'Clinical Trial') AND ('cancer')" -k 100 -o e_cancer_clinical_trial -x   
+ami -p e_cancer_clinical_trial section
+```
 From a rough skim through using Windows directory search bar, I found almost all the papers have Ethics Statements. However, the placement of the statement within the paper, varied. 
+
+#### Stem Cell Research:
+```
+pygetpapers -q "stem cell" -k 100 -o e_stem_cell -x
+ami -p e_stem_cell section
+````
+Roughly 25% of the papers had Ethic Statements. 
+
+
+### Common Phrases in Ethics Statement:
+- not required
+- reviewed and approved by
+- informed consent
+- human participants
+
+#### Hard to get structured information
+- our institute committee (makes it hard to pull out the organization name)
+- national and institution requirements (which nation? which institute?)
