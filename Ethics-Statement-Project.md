@@ -4,13 +4,15 @@ PMR, Daniel Meitchen, Shweata N. Hegde
 ## Vision 
 Daniel Meitchen: _While the research ecosystem is moving towards increased openness, the speed of this shift varies. For example, the process of ethical review and appraisal of scholarly research remains largely hidden from the public and even from interested observers, which impedes standardization, harmonization and interoperability, both within and across communities. A recent development in parts of biomedicine and related fields has been the systematic addition of ethics statements in publications, so as to provide some information about the ethical aspects of the reported research. Here, we propose to mine such statements for information about the process and to convert this into structured information._
 
+More on the idea here: https://github.com/Daniel-Mietchen/ideas/issues/499
+
 ## Directions (2021-05-07)
 - Create a dictionary with commonly used phrases (engrams) in Ethics Statements
 - Pull out identifiers from these statements
 - Pull out Ethics Committees and add them to Wikidata
 
 ## Initial Exploration - Shweata
-- I wanted to get a feel for how many papers have Ethics Statements. I tried an exploratory topic-wise breakdown on a corpus of 100.
+- I wanted to get a feel for how many papers have Ethics Statements. I tried an exploratory topic-wise breakdown on a corpus of 100. In some cases, the papers didn't have an explicit Ethics Statement section and were buried within the methods. 
 
 #### Clinical Research related to cancer
 ```
@@ -24,15 +26,36 @@ From a rough skim through using Windows directory search bar, I found almost all
 pygetpapers -q "stem cell" -k 100 -o e_stem_cell -x
 ami -p e_stem_cell section
 ````
-Roughly 25% of the papers had Ethic Statements. 
+Roughly 25% of the papers had Ethics Statements. 
 
 
 ### Common Phrases in Ethics Statement:
-- not required
+- not required/ not applicable
+```
+-<notes>
+<title>Declarations</title>
+ -<notes id="FPar1">
+ <title>Ethics approval and consent to participate</title>
+<p id="Par41">Not applicable.</p>
+```
 - reviewed and approved by
 - informed consent
 - human participants
-
+- animal study
+- written informed consent
+- potentially identifiable images
+```
+<p>The studies involving human participants were reviewed and approved by the Research Ethics Committee of the Ninth People’s Hospital (approval NO. SH9H-2020-TK60-1).
+ The patients/participants provided their written informed consent to participate in this study.
+ The animal study was reviewed and approved by Animal Care and Use Committee of Shanghai Jiao Tong University Affiliated Ninth People’s Hospital (approval NO. SH9H-2020-A132-1).
+Written informed consent was obtained from the individual(s) for the publication of any potentially identifiable images or data included in this article.</p>
+```
+_PMC8049442_
 #### Hard to get structured information
 - our institute committee (makes it hard to pull out the organization name)
+```
+<p>The study involving clinical outcome of human participants was reviewed and approved by Institutional Review Board. /
+The patients/participants provided their written informed consent before treatment.</p>
+```
+_PMC8019941_
 - national and institution requirements (which nation? which institute?)
