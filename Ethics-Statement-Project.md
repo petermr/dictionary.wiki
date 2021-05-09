@@ -72,3 +72,7 @@ The patients/participants provided their written informed consent before treatme
 ```
 _PMC8019941_
 - national and institution requirements (which nation? which institute?)
+
+## Resources:
+- https://en.wikipedia.org/wiki/Ethics_committee_(European_Union)
+- https://en.wikipedia.org/wiki/Institutional_review_board
