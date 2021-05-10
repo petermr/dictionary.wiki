@@ -628,6 +628,7 @@ optional arguments:
 - Brief recap of the 'CEVopen work' so far to Leeja
 - PMR gives demonstration of our software `pygetpapers`, `pyami` & `gui.py` to Leeja
 - Review of each interns SPARQL query and dictionary as well
+- PMR also discussed dictionary enhancements, especially to help select terms (description, images, categories (e.g. different subtypes))
  
 
 
