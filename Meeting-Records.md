@@ -606,6 +606,24 @@ optional arguments:
 - PMR explain `ami-gui.py` it's `launch`, `browser` and it's different category of section 
 #### Immediate tasks
 - Everybody should come up with a SPARQL query for respective dictionary
+### Date: 3rd May 2021
+### Participants: PMR, GY, Talha, Vasant, Shweata, Kanishka, Radhu, Ambreen, Leeja
+### Key Points
+- Welcome Leeja, the new NIPGR intern!
+- Introduction given by each intern and brief overview of their role in project.
+- Brief introduction given to Leeja about getting started, projects and dictionaries.
+- Welcome Daniel Mietchen 
+- Review of Wikidata/Scholia in relation to CEVOpen with Daniel
+   -  [https://github.com/Daniel-Mietchen/ideas/issues/499 ](https://github.com/Daniel-Mietchen/ideas/issues/499 )
+   -  [https://scholia.toolforge.org/topic/Q202864](https://scholia.toolforge.org/topic/Q202864)
+   -  [https://scholia.toolforge.org/venue/Q3359737](https://scholia.toolforge.org/venue/Q3359737)
+   -  [https://scholia.toolforge.org/work/Q21090025](https://scholia.toolforge.org/work/Q21090025)
+   -  List of newly described/ redescribed taxa [http://tb.plazi.org/GgServer/static/newToday.html](http://tb.plazi.org/GgServer/static/newToday.html)
+   -  Also lexemes: [https://www.wikidata.org/wiki/Wikidata:Lexicographical_coverage](https://www.wikidata.org/wiki/Wikidata:Lexicographical_coverage)
+   -  Re FAIR ethics, see also [http://doi.org/10.5281/zenodo.2559998](http://doi.org/10.5281/zenodo.2559998) and [http://doi.org/10.5281/zenodo.4720432](http://doi.org/10.5281/zenodo.4720432)
+   -  for generic questions about open science, you can use [https://ask-open-science.org/](https://ask-open-science.org/)
+   -  [sourcemd.toolforge.org/index_old.php](sourcemd.toolforge.org/index_old.php)
+
 
 
 
