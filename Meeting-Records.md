@@ -606,7 +606,7 @@ optional arguments:
 - PMR explain `ami-gui.py` it's `launch`, `browser` and it's different category of section 
 #### Immediate tasks
 - Everybody should come up with a SPARQL query for respective dictionary
-### Date: 3rd May 2021
+### Date: 6th May 2021
 ### Participants: PMR, GY, Talha, Vasant, Shweata, Kanishka, Radhu, Ambreen, Leeja
 ### Key Points
 - Welcome Leeja, the new NIPGR intern!
@@ -622,7 +622,13 @@ optional arguments:
    -  Also lexemes: [https://www.wikidata.org/wiki/Wikidata:Lexicographical_coverage](https://www.wikidata.org/wiki/Wikidata:Lexicographical_coverage)
    -  Re FAIR ethics, see also [http://doi.org/10.5281/zenodo.2559998](http://doi.org/10.5281/zenodo.2559998) and [http://doi.org/10.5281/zenodo.4720432](http://doi.org/10.5281/zenodo.4720432)
    -  for generic questions about open science, you can use [https://ask-open-science.org/](https://ask-open-science.org/)
-   -  [sourcemd.toolforge.org/index_old.php](sourcemd.toolforge.org/index_old.php)
+- Daniel discussed **Zika Virus** worked with wikidata and recently published works on the this topic as well **Ethics Statements** for PMC articles
+- Daniel also discussed **Plazi **is an association supporting and promoting the development of persistent and openly accessible digital taxonomic literature.
+- PMR create initial project for Leeja (especially a dictionary- `Essential oil-compound`)
+- Brief recap of the 'CEVopen work' so far to Leeja
+- PMR gives demonstration of our software `pygetpapers`, `pyami` & `gui.py` to Leeja
+- Review of each interns SPARQL query and dictionary as well
+ 
 
 
 
