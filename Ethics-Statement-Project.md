@@ -56,7 +56,8 @@ None had Ethics Statements.
 - human participants
 - animal study
 - written informed consent
-- potentially identifiable images
+- potentially identifiable images  
+...
 ```
 <p>The studies involving human participants were reviewed and approved by the Research Ethics Committee of the Ninth People’s Hospital (approval NO. SH9H-2020-TK60-1).
  The patients/participants provided their written informed consent to participate in this study.
