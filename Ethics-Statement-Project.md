@@ -77,3 +77,6 @@ _PMC8019941_
 ## Resources:
 - https://en.wikipedia.org/wiki/Ethics_committee_(European_Union)
 - https://en.wikipedia.org/wiki/Institutional_review_board
+
+### Meeting 2021-05-10
+#### Build a manual dictionary with frequently used n-grams in Ethics Statements. 
