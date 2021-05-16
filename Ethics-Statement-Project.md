@@ -81,7 +81,29 @@ _PMC8019941_
 ### Meeting 2021-05-10
 #### Build a manual dictionary with frequently used n-grams in Ethics Statements. 
 
+### An example of well written Ethics Statement:
+```
+<?xml version="1.0" encoding="UTF-8"?>
 
+-<notes id="FPar1">
+
+<title>Ethics approval and consent to participate</title>
+
+<p id="Par76">The study has been approved by the medical ethics committee Utrecht (MEC18/712). The medical ethics committee Utrecht belongs to the UMC Utrecht and the Prinses Máxima Center. Reference number SL/rc/19/009541. The study will be conducted according to the principles of the Declaration of Helsinki (10th version, Fortaleza 2013) and in concordance with the Dutch Medical Research Improving Human Subjects Act (WMO) and other applicable guidelines, regulations and acts.</p>
+
+
+-<p id="Par77">
+Authorships will be defined following the International Committee of Medical Journal Editors guidelines [ 
+<xref rid="CR23" ref-type="bibr">23</xref>
+]. 
+</p>
+
+<p id="Par78">The patients treating physicians, local investigator or research nurse of the participating hospitals will follow ICH-GCP and other applicable regulations in informing the patient and obtaining consent. This includes explaining the CONNECTION-II study to the patient, providing him/her with information such as the expected efficacy and possible side effects, and that refusal to participate will not influence further options for therapy. Before informed consent may be obtained, the investigator should provide the patient ample time and opportunity to inquire about details of the trial and to decide whether or not to participate in the trial. All questions about the trial should be answered to the satisfaction of the patient. Only after written informed consent, the patient will be included in this study. The inclusion has to take place shortly after diagnosis to prevent delay in treatment.</p>
+
+<p id="Par79">Patients are well informed that participation in voluntary and that they may withdraw at any point during the study.</p>
+
+</notes>
+```
 ### `ami_gui.py` search results
 ```
 MOVE make_dictionary
