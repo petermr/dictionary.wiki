@@ -629,6 +629,42 @@ optional arguments:
 - PMR gives demonstration of our software `pygetpapers`, `pyami` & `gui.py` to Leeja
 - Review of each interns SPARQL query and dictionary as well
 - PMR also discussed dictionary enhancements, especially to help select terms (description, images, categories (e.g. different subtypes))
+### Date: 10th May 2021
+### Participants: PMR, Ayush, Talha, Vasant, Shweata, Kanishka, Radhu, Leeja
+### Key Points
+- Standup by interns 
+   - what I did
+   - what I plan to do
+   - what is blocking me
+- Discuss project of Leeja
+   - Leeja's role is to help create a phytochemistry resource that integrates the dictionaries:
+      - plants (Radhu)
+      - their essential oils and the compounds in them (Talha)
+      - geographical information (Ambreen)
+      - biological and other activity (Radhu)
+   - This will be driven by text from the phytochemical/EO literature and Wikidata. In general the papers will report:
+      - what plant/s were used
+      - where they were found/harvested
+      - the oils extracted from them
+      - the activity reported
+- Review of immediate priorities
+   - dictionaries
+   - searching using `ami-gui`
+- Shweata gave brief overview of `Ethics subproject `
+- Ayush discussed automated documentation of `pygetpapers` and few new feature
+- Ayush introduced `a logo`, `table of contents` and `architecture diagrams` 
+- Ayush Added other things in readme [https://github.com/petermr/pygetpapers/blob/main/README.md](https://github.com/petermr/pygetpapers/blob/main/README.md) 
+### Date: 13th May 2021 (VOLUNTARY session)
+### Participants: PMR, GY, Shweata, Radhu
+### Key Points
+- PMR developed the update_from_Sparql function for dictionaries
+- PMR discussed the code in `search_lib.SearchDictionary.test()`
+   - The components are:
+      - `id_name` The field containg the wikidataURL
+      - `sparql_name` The `name` of `binding` in the sparql file
+      - `dict_name` name of the new child element in the dictionary
+
+
  
 
 
