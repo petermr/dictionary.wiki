@@ -663,6 +663,7 @@ optional arguments:
       - `id_name` The field containg the wikidataURL
       - `sparql_name` The `name` of `binding` in the sparql file
       - `dict_name` name of the new child element in the dictionary
+- pyami update dictionaries from sparql
 
 
  
