@@ -664,7 +664,7 @@ optional arguments:
       - `sparql_name` The `name` of `binding` in the sparql file
       - `dict_name` name of the new child element in the dictionary
 - pyami update dictionaries from sparql
-### Date: 17th May 2021 (VOLUNTARY session)
+### Date: 17th May 2021
 ### Participants: PMR, GY, Shweata, Radhu, Kanishka, Vasant, Sagar
 ### Key Points
 - Welcome Sagar the new NIPGR intern!
@@ -683,6 +683,16 @@ optional arguments:
 #### Immediate tasks
 - Sagar need to collect a list of all intern dictionaries and indicate which require updating from SPARQL 
 - All SPARQL output names should be of the form: **`sparql_d(d).xml`**
+### Date: 17th May 2021 (VOLUNTARY session)
+### Participants: PMR, Ayush, Sagar, Shweata, Radhu, Kanishka
+### Key Points
+- Review of `pygetpapers` by Ayush
+   - He added the `prototype code` at [https://github.com/ayush4921/funlilrepo/blob/main/test.py](https://github.com/ayush4921/funlilrepo/blob/main/test.py)
+   - Ayush discussed issue with supplementary files and added check for zero size supp files
+- Review of `ami_gui.py` by PMR
+   -  PMR discuss how to extract images with the help of Selenium from PDF 
+- Creation of (exact) multiword search and demonstrate with the dictionaries `country`, `eoplant` and `organization`  
+- Creation of `sparql2amidict.py` including display options based on `ami_gui` by PMR
 
 
  
