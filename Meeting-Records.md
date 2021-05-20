@@ -683,7 +683,7 @@ optional arguments:
 #### Immediate tasks
 - Sagar need to collect a list of all intern dictionaries and indicate which require updating from SPARQL 
 - All SPARQL output names should be of the form: **`sparql_d(d).xml`**
-### Date: 17th May 2021 (VOLUNTARY session)
+### Date: 19th May 2021 (VOLUNTARY session)
 ### Participants: PMR, Ayush, Sagar, Shweata, Radhu, Kanishka
 ### Key Points
 - Review of `pygetpapers` by Ayush
