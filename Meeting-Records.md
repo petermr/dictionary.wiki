@@ -664,6 +664,25 @@ optional arguments:
       - `sparql_name` The `name` of `binding` in the sparql file
       - `dict_name` name of the new child element in the dictionary
 - pyami update dictionaries from sparql
+### Date: 17th May 2021 (VOLUNTARY session)
+### Participants: PMR, GY, Shweata, Radhu, Kanishka, Vasant, Sagar
+### Key Points
+- Welcome Sagar the new NIPGR intern!
+- Introduction given to Sagar and brief overview of his role in project
+- PMR gave brief introduction about project and shows the dictionaries and explain the interrelationships and the minicorpora
+- PMR demonstrates the software `ami_gui`, `ami_search` to  sagar
+- Shweata gave brief overview of `Ethics Statement Project`
+- Review of Dictionary and their SPAQRL output(interns who are present describe their projects)
+   - Radhu discussed `eoplant` and `activity` dictionary and update of SPARQL output of `eoplant` dictionary
+   - Kanishka discussed `invasiveplants` dictionary and PMR suggested to add GISD database  
+   - Vasant
+- PMR suggested following points for the dictionary and SPARQL output
+   - SPARQL output are in .XML format
+   - Root element is Dictionary, and it must have a title. And it's got a number of entry elements. Entry element has a large number of attributes.
+   - Synonyms are child elements under entry
+#### Immediate tasks
+- Sagar need to collect a list of all intern dictionaries and indicate which require updating from SPARQL 
+- All SPARQL output names should be of the form: **`sparql_d(d).xml`**
 
 
  
