@@ -675,7 +675,7 @@ optional arguments:
 - Review of Dictionary and their SPAQRL output(interns who are present describe their projects)
    - Radhu discussed `eoplant` and `activity` dictionary and update of SPARQL output of `eoplant` dictionary
    - Kanishka discussed `invasiveplants` dictionary and PMR suggested to add GISD database  
-   - Vasant
+   - Vasant discussed images display of `plantpart` dictionary  
 - PMR suggested following points for the dictionary and SPARQL output
    - SPARQL output are in .XML format
    - Root element is Dictionary, and it must have a title. And it's got a number of entry elements. Entry element has a large number of attributes.
