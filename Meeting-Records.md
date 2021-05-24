@@ -693,6 +693,23 @@ optional arguments:
    -  PMR discuss how to extract images with the help of Selenium from PDF 
 - Creation of (exact) multiword search and demonstrate with the dictionaries `country`, `eoplant` and `organization`  
 - Creation of `sparql2amidict.py` including display options based on `ami_gui` by PMR
+### Date: 20th May 2021
+### Participants: PMR, Sagar, Talha, Shweata, Radhu, Kanishka
+### Key Points
+- Discussion about today's meeting agenda
+- PMR demonstrates the progress of `ami_gui` with the dictionary `eoPlant` and `organization` and explain the multiword terms searching and getting images in the paper
+- Allocation of work to the Sagar - Dictionary manager 
+- Report on dictionaries and Sagar create Wiki table and present it [https://github.com/petermr/CEVOpen/wiki/Intern-Dictionaries](https://github.com/petermr/CEVOpen/wiki/Intern-Dictionaries) and the tasks include:
+   - checking title of dictionary is the same as filename 
+   - for each entry:
+      - checking that Wikipedia links are present
+      - checking Wikidata links
+      - checking that term is a useful noun of phrase Much of this can be done automatically
+- Review of `eoPlant` and `activity` dictionary and discussed the changes as below:
+   - rename to eoPlant name
+   
+
+
 
 
  
