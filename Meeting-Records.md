@@ -706,7 +706,12 @@ optional arguments:
       - checking Wikidata links
       - checking that term is a useful noun of phrase Much of this can be done automatically
 - Review of `eoPlant` and `activity` dictionary and discussed the changes as below:
-   - rename to eoPlant name
+   - rename `plant` to `eoPlant` name of dictionary
+   - add minicorpus of 1000 paper for `activity` dictionary
+-  Shweata showed how Ayush and she were able to extract phrases from Ethics Statement using `SpaCy` and also discussed the problems of organization dictionary i.e. the rendering issue
+
+
+
    
 
 
