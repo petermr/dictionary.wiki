@@ -709,6 +709,46 @@ optional arguments:
    - rename `plant` to `eoPlant` name of dictionary
    - add minicorpus of 1000 paper for `activity` dictionary
 -  Shweata showed how Ayush and she were able to extract phrases from Ethics Statement using `SpaCy` and also discussed the problems of organization dictionary i.e. the rendering issue
+### Date: 24th May 2021
+### Participants: PMR, Sagar, Talha, Vasant, Shweata, Radhu, Kanishka, Bhavini
+### Key Points
+- Welcome new intern - Bhavini
+- Introduction given to Bhavini and brief overview of his role in project
+- Brief introduction by each intern and getting started
+- Shweata gave introduction about project and shows the dictionaries and explain the interrelationships and the minicorpora  
+- Shweata gave brief about code of conduct to bhavini
+- Each interns present their work by screen sharing and explain working status
+- `ami-gui` review by PMR- search strategy, term extraction (Rake) 
+- Ayush explain `pygetpapers` to bhavini and aslo discussed suppdata and images issue with PMR
+- Feedback from ethics projectby Shweata
+### Date: 26th May 2021 (VOLUNTARY session)
+### Participants: PMR, Sagar, Shweata, Radhu
+### Key Points
+- Shweata and PMR discussed issue with publishing scholarly articles 
+- PMR demonstrate `ami_gui` with `eoPlant` and `organization` dictionary
+- Sagar present the list dictionaries that need automatic updating by SPARQL files [https://github.com/petermr/CEVOpen/wiki/Intern-Dictionaries](https://github.com/petermr/CEVOpen/wiki/Intern-Dictionaries)
+- PMR updated the SPARQL update tool, At present it's a test
+   - `SearchDictionary.test_update_in_repo()`
+- with the help of SPARQL update tool PMR update features such as `image_link`, `taxon` in `eoPlant` dictionary 
+#### Immediate tasks
+- Every interns make sure to give information of dictionaries and their issues to Sagar
+### Date: 27th May 2021
+### Participants: PMR, GY, Sagar, Talha, Vasant, Shweata, Radhu, Kanishka, Bhavini
+### Key Points
+- Gita ma'am and PMR discuss the Guidance for interns thesis/reports [https://github.com/petermr/CEVOpen/wiki/THESIS-strategy#update-2021-05-24](https://github.com/petermr/CEVOpen/wiki/THESIS-strategy#update-2021-05-24)
+- Sagar present the current update of the intern's dictionary and their SPARQL output to Gita ma'am
+- Gita ma'am suggest point such as dictionary link, table strategy to Sagar and also suggest NIPGR intern to make small video clip on their work
+- PMR demonstrate the latest version of `ami_gui` to gita Ma'am and shows how we can extract image for each particular plant species
+- Process the updating of:
+   - `eoPlant` @Radhu Ladani 
+   - `activity` @Radhu Ladani 
+   - `Invasive` @Kanishka
+   - `Compounds` @Talha Hasan
+   - `Plant Parts` @VASANT KUMAR
+   - `Plant Genus` @Shweata Hegde
+   - `Organization` @Shweata Hegde
+
+
 
 
 
