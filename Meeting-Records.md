@@ -755,6 +755,9 @@ optional arguments:
 - PMR suggest building a tool that works the same as traditional `ami` so we can solve the problem of case sensitive issue with the data frequency table
 - PMR discuss the open literature search [https://openknowledgemaps.org/](https://openknowledgemaps.org/) with the invasive spices
 - Vasant gives an update of the gene list and discusses the direction of creating the dictionary on it 
+### Date: 1st June 2021 (VOLUNTARY session)
+### Participants: PMR, Sagar, Chaitanya, Shweata, Radhu
+### Key Points
 
 
 
