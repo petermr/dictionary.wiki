@@ -755,9 +755,20 @@ optional arguments:
 - PMR suggest building a tool that works the same as traditional `ami` so we can solve the problem of case sensitive issue with the data frequency table
 - PMR discuss the open literature search [https://openknowledgemaps.org/](https://openknowledgemaps.org/) with the invasive spices
 - Vasant gives an update of the gene list and discusses the direction of creating the dictionary on it 
-### Date: 1st June 2021 (VOLUNTARY session)
-### Participants: PMR, Sagar, Chaitanya, Shweata, Radhu
-### Key Points
+### Date: 3rd June 2021 
+### Participants: PMR, Gy, Sagar, Chaitanya, Vasant, Talha, Bhavini, Shweata, Radhu, Kanishka
+### Key Point
+- Gita ma'am discussed the Sagar work for the project to management and Sagar needs to start work on a separate project.
+- Sagar discussed his idea of secondary metabolite dictionary with PMR and Gita ma'am
+- Gita ma'am suggests Sagar work with Radhu's and Kanishka's dictionary to maintain it in a proper way and need to find the missing data of synonyms and Wikipedia page URL of entries in the dictionary
+- PMR and Gita ma'am discuss the process of assigning roles for new interns.
+- current update of `ami_gui` demonstrated by PMR to Gita ma'am and value extraction for the specific section of the paper for the data table value.
+- Radhu and shweata present their dictionary by screen sharing and Talha, Vasant also give the update to the Gita ma'am
+- PMR discussed the inter annotated agreement for the `ami_gui`
+- by `ami_gui` PMR introduced the classification of values on the basis of false-positive and false-negative criteria
+- PMR also introduced the **GoldStandard in Abstracts of oil26** [https://github.com/petermr/CEVOpen/wiki/GoldStandard-in-Abstracts-of-oil26](https://github.com/petermr/CEVOpen/wiki/GoldStandard-in-Abstracts-of-oil26)
+#### Immediate tasks
+Every intern come up with the data file for GoldStandard in Abstracts of oil26
 
 
 
