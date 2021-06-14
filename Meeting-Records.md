@@ -768,8 +768,18 @@ optional arguments:
 - by `ami_gui` PMR introduced the classification of values on the basis of false-positive and false-negative criteria
 - PMR also introduced the **GoldStandard in Abstracts of oil26** [https://github.com/petermr/CEVOpen/wiki/GoldStandard-in-Abstracts-of-oil26](https://github.com/petermr/CEVOpen/wiki/GoldStandard-in-Abstracts-of-oil26)
 #### Immediate tasks
-Every intern come up with the data file for GoldStandard in Abstracts of oil26
-
+- Every intern come up with the data file for GoldStandard in Abstracts of oil26
+### Date: 10th June 2021 
+### Participants: PMR, Sagar, Chaitanya, Vasant, Vishmaya, Shweata, Radhu, Kanishka
+### Key Point
+- Welcome new intern Vishmaya
+- Shweata introduced the project framework and working management and role of each intern [https://github.com/petermr/CEVOpen/wiki/Interns-and-Roles](https://github.com/petermr/CEVOpen/wiki/Interns-and-Roles) 
+- Radhu and Kanishka explain their works and dictionary to Vishmaya
+- PMR explains the refactoring of `ami-gui` into `pyami` and narratives/sub workflows through the modules which proposed functionality
+- PMR also gives guidance for the gold standard of the abstract of `oil26` [https://github.com/petermr/CEVOpen/wiki/GoldStandard:-Abstracts-of-oil26](https://github.com/petermr/CEVOpen/wiki/GoldStandard:-Abstracts-of-oil26)
+- Chaitanya and PMR discussed developments `inML.classification (TfIdfTokenizer)`
+#### Immediate tasks
+- Every intern come up with the sets of rules for their miniproject and dictionaries
 
 
 
