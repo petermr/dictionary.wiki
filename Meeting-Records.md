@@ -782,7 +782,11 @@ optional arguments:
 - Every intern come up with the sets of rules for their miniproject and dictionaries
 
 
+## Meeting Record
+## Date: 2021-07-01
+## Participants: GY, PMR, Shweata, Radhu, Kanishka, Talha, Vasant, Chaitanya, Bhavini
 
+January interns (Radhu, Kanishka, Talha, Vasant) presented their research work and talked about their thesis. Radhu's stint came to an end as she submitted her thesis and video presentation. Kanishka's report showed improvements, a few suggestions were made by GY and PMR to improve the report ( Mentioning the fact that corpus size and query heavily effect the conclusions we can draw from our corpus ). Vasant and Talha have one month to improve their dictionaries and deal with scientific problems (e.g dealing with isomers etc. ) . June interns (Bhavini, Chaitanya) presented their research plan after completing one month in the project. Priorities were assigned by PMR to both Bhavini and Chaitanya. Chaitanya will work on the ethics statement project alongside Shweata. Ayush talked about improvements in pygetpapers and how it more conformant. Usage of pylint discussed in brief. PMR demonstrated pyami usage in command line and the usage of symbolic names using config files. Sagar gave an update on current status of the plant gene dictionary. The meeting concluded after Shweata demonstrated the usage if k-means clustering in her ethics statement project to derive features and classify sentences into clusters.
 
 
 
