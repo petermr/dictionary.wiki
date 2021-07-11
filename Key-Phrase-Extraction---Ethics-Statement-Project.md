@@ -6,4 +6,22 @@
 2. We can extract the different ethics committees, organizations, universities and hospitals mentioned in the ethics statements/section of a given publisher. 
 3. We can access the approval number of the study. 
 - All of these details assist us in public policy design and implementation. Ethical practices also safeguard the rights of an individual to be informed of the potential risk involved in the procedures/medications that are being administered. The need for such practices is highly [evident](https://www.nature.com/articles/nature.2013.13700)
-## 
+## [PKE](https://github.com/boudinfl/pke) models used and link to documentation :-
+1. [KP-Miner](https://aclanthology.org/S10-1041.pdf)
+2. [YAKE!](https://www.sciencedirect.com/science/article/abs/pii/S0020025519308588?via%3Dihub)
+3. [TextRank](https://aclanthology.org/W04-3252.pdf)
+4. [SingleRank](https://aclanthology.org/C08-1122.pdf)
+5. [PositionRank](https://aclanthology.org/P17-1102.pdf)
+6. [MultipartiteRank](https://arxiv.org/abs/1803.08721)
+## Other tools and key phrase extraction models:-
+1. [RAKE Rapid Automatic Keyword Extraction](https://pypi.org/project/rake-nltk/)
+2. [nltk library python](https://pypi.org/project/nltk/)
+3. [String module python](https://docs.python.org/3/library/string.html)
+4. [Pandas library python](https://pypi.org/project/pandas/)
+5. [Logging module python](https://docs.python.org/3/library/logging.html)
+6. [Spacy library python](https://pypi.org/project/spacy/)
+7. PyCharm IDE 
+8. Python version 3.9
+## Results:
+- We obtained the following key-phrases and key words after using the models mentioned above:-
+  https://github.com/petermr/dictionary/blob/main/ethics_statement_project/key_phrase_extraction/results.md
