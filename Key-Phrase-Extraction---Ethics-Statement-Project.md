@@ -25,3 +25,7 @@
 ## Results:
 - We obtained the following key-phrases and key words after using the models mentioned above:-
   https://github.com/petermr/dictionary/blob/main/ethics_statement_project/key_phrase_extraction/results.md
+## Expectations:
+- Example ethics statement :-
+The studies involving human participants were reviewed and approved by the Institutional Review Board of Tongji Medical College, Huazhong University of Science and Technology. The patients/participants provided their written informed consent to participate in this study. The animal study was reviewed and approved by the Institutional Review Board of Tongji Medical College, Huazhong University of Science and Technology. Written informed consent was obtained from the individual(s) for the publication of any potentially identifiable images or data included in this article. 
+- We aim to extract relevant pieces of information such as the organization which is Tongji Medical College in this particular example. This a Named Entity Recognition problem which we have tackled using spacy. We also want to extract the type of consent, in this case it is 'written informed consent'. We can derive information about the involvement of human participants in the study. 
