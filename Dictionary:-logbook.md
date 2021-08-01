@@ -3,7 +3,10 @@
 **It is critical to record all information that leads to the creation and modification of a dictionary.**
 
 ## method
-Each change to a dictionary should have a complete record of what was done. Any raw files should be preserved, and any manual edits described in sufficient detail.
+Each change to a dictionary should have a complete record of what was done. Any raw files should be preserved, and any manual edits described in sufficient detail. 
+
+## proposal
+Dictionary creation should be proposed on the Wiki and solicit community comments
 
 # template for incremental modification
 
