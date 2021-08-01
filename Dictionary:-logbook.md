@@ -8,21 +8,33 @@ Each change to a dictionary should have a complete record of what was done. Any 
 # template for incremental modification
 
 ## modification
-This should us the controlled vocabulary:
+This should use the controlled vocabulary:
 
-### creation
+### CREATION
 (Only applies to the first entry). 
 
-### global_edit
-This text represents an edit which potentially applies to all entries. Examples:
-
-* manual. All 
+### EDIT
+This text represents an edit which potentially applies to all entries or only selected. Examples:
 
 #### manual
-The author has edited all appropriate entries. 
+The author has edited all appropriate entries. Examples:
+* "edited `<metadata>` to include authors"
+* "removed typos from descriptions"
 
 #### automatic
-A script or program has been applied
+A script or program has been applied. Examples:
+* ran `foo.py` to move attribute 
+````
+   <entry bar="value" ...>
+ to 
+   <entry ...>
+      <related wikidata="P123" name="bar">value</related>
+
+```
+a total of 456 edits were made
+
+### diff
+We should compute the `diff` (Github should be able to do this).
 
 
 ## date
