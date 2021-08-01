@@ -30,7 +30,7 @@ A script or program has been applied. Examples:
    <entry ...>
       <related wikidata="P123" name="bar">value</related>
 
-```
+````
 a total of 456 edits were made
 
 ### diff
@@ -44,3 +44,10 @@ date of work
 person or group carrying out the work
 
 ## input
+ALL Inputs, whether automatic or manual must be described in detail. Examples:
+* The Wikipedia list of parasitic plants (give URL) was used manually to create a list of 123 entries. 
+* `amidict` was run with the following command (give URL targets)
+* A "seed list" of the 123 commonest plants in biorxiv was created (list filename) and expanded with `amidict`
+* the SPARQL query (myplant.sparql) was run on Wikidata to give 234 entries
+
+We shall need more detail as we proceed.
